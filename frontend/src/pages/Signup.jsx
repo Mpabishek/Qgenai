@@ -17,31 +17,31 @@ function SignUp() {
     setMessage('')
     setError('')
 
-    const { error } = await supabase.auth.signUp({
-      email,
-      password,
-      options: {
-        data: {
-          display_name: displayName,
+    try {
+      const { error } = await supabase.auth.signUp({
+        email,
+        password,
+        options: {
+          data: {
+            display_name: displayName,
+          },
         },
-      },
-    })
-
-    if (error) {
-      setError(error.message)
-    } else {
+      })
+      if (error) throw error
       setMessage(
         'Account created successfully. Check your email if confirmation is enabled.'
       )
+    } catch (signupError) {
+      setError(signupError.message || 'Unable to create your account. Please try again.')
+    } finally {
+      setLoading(false)
     }
-
-    setLoading(false)
   }
 
   return (
     <div className="auth-page">
 
-      <div className="auth-background"></div>
+      <div className="auth-background" aria-hidden="true" />
 
       <div className="auth-container">
 
@@ -86,15 +86,17 @@ function SignUp() {
 
             <div className="auth-field">
 
-              <label>
+              <label htmlFor="signup-name">
                 Display name
               </label>
 
               <input
+                id="signup-name"
                 type="text"
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
                 placeholder="Your name"
+                autoComplete="name"
                 required
               />
 
@@ -103,15 +105,17 @@ function SignUp() {
 
             <div className="auth-field">
 
-              <label>
+              <label htmlFor="signup-email">
                 Email
               </label>
 
               <input
+                id="signup-email"
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.com"
+                autoComplete="email"
                 required
               />
 
@@ -120,16 +124,18 @@ function SignUp() {
 
             <div className="auth-field">
 
-              <label>
+              <label htmlFor="signup-password">
                 Password
               </label>
 
               <input
+                id="signup-password"
                 type="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Create a password"
                 minLength={6}
+                autoComplete="new-password"
                 required
               />
 
@@ -137,14 +143,14 @@ function SignUp() {
 
 
             {error && (
-              <div className="auth-error">
+                <div className="auth-error" role="alert">
                 {error}
               </div>
             )}
 
 
             {message && (
-              <div className="auth-success">
+                <div className="auth-success" role="status" aria-live="polite">
                 {message}
               </div>
             )}

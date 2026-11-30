@@ -1,0 +1,6149 @@
+{
+  "dataset_name": "QGenAI original GATE MCQ supplemental bank",
+  "syllabus_sources": [
+    "https://gate2026.iitg.ac.in/exam-papers-and-syllabus.html",
+    "https://gate2026.iitg.ac.in/doc/GATE2026_Syllabus/CS_2026_Syllabus.pdf",
+    "https://gate2026.iitg.ac.in/doc/GATE2026_Syllabus/MA_2026_Syllabus.pdf",
+    "https://gate2026.iitg.ac.in/doc/GATE2026_Syllabus/GA_2026_Syllabus.pdf"
+  ],
+  "records": [
+    {
+      "source_question_id": "QGENAI_GATE_001",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "For f(x)=x^3, find f'(2).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "12",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Power rule gives (n+1)x^n, hence 12."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_002",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Find the slope of y=sin(3x) at x=0.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "-3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Chain rule gives n cos(0)=n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_003",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Evaluate the integral of x^3 from 0 to 1.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/4",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "1/5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "An antiderivative is x^n/n; the endpoint difference is 1/n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_004",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Evaluate the limit of sin(5x)/x as x approaches 0.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "25",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Using sin(u)/u approaching 1 gives the multiplier n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_005",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "For y=x^2+6x, find the tangent slope at x=1.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "7",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The derivative is 2x+n; at x=1 it is n+2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_006",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "For y=(x+2)^2, find y' at x=1.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "3",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Chain rule gives y'=2(x+n)."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_007",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Find the stationary x-coordinate of f(x)=x^2-6x+13.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "-3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "0",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Set f'=2x-2n equal to zero, giving x=n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_008",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Evaluate the integral of 3x^2+4 from 0 to 1.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "7",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Integrate to x^3+nx and evaluate the endpoints."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_009",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Find the tangent line to y=x^2 at x=5.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "y=5x+25",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "y=10x+25",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "y=5x-25",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "y=10x-25",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "At x=n the point is (n,n^2) and slope is 2n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_010",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A circle radius grows at 2 cm/s. At radius 6, find its area growth rate.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "36pi cm^2/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4pi cm^2/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "24pi cm^2/s",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "12pi cm^2/s",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "A=pi r^2, so dA/dt=2pi*r*2=4n pi."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_011",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For x>0, minimize x+4/x.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "AM-GM gives a minimum 2n at x=n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_012",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For f(x)=x^4-9x^2, find f''(0).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "-18",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "0",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "18",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "-9",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "f''=12x^2-2n^2, so at zero it is -2n^2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_013",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Evaluate the improper integral of exp(-4x) from 0 to infinity.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/16",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1/4",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "An antiderivative is -exp(-nx)/n, giving 1/n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_014",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Find the coefficient of x^2 in the Taylor expansion of exp(5x) at zero.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "25",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5/2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "25/2",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "5",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The coefficient is f''(0)/2, namely n^2/2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_015",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Calculus",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "If f'(x)=x^2-36, on what interval is f decreasing?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "all real x",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "-6<x<6",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "x<6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "x>6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The derivative is negative when x^2<n^2, between -n and n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_016",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "How many subsets does a set with 2 elements have?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Each element is included or excluded, giving 2^n subsets."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_017",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "How many edges does a cycle with 4 vertices have?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "A cycle has one edge per vertex."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_018",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Find (17) mod 4.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "n^2 is divisible by n, leaving remainder one."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_019",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "How many unordered pairs can be selected from 7 objects?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "128",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "21",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "42",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "7",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Use the combination count C(n+2,2)."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_020",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "How many binary strings of length 6 exist?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "64",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "36",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Each of n positions has two possible bits."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_021",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "How many onto functions map a 2-element set to another 2-element set?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "An onto mapping is a bijection here, giving 2! mappings."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_022",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A graph has 5 vertices and 4 edges. What is its degree sum?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "4",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The handshaking lemma says degree sum equals twice the edge count."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_023",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "How many people guarantee that two share a birth month?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "25",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "13",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "24",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "There are 12 months; 13 people force a shared month."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_024",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "In how many ways can 5 distinct books be arranged if two specified books are adjacent?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "48",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "120",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "32",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Treat the pair as a block: (n-1)! arrangements times two orders."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_025",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Does reflexivity and symmetry of a relation guarantee transitivity?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Yes",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Only on finite sets",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Only if antisymmetric",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "No",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Reflexivity and symmetry alone do not ensure transitivity."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_026",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A connected planar graph has 4 vertices and 6 edges. Find its number of faces.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "3",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Euler formula V-E+F=2 gives F=n+2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_027",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "How many onto functions map a 3-element set to a 2-element set?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "8",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "There are 2^3 functions; remove two constant functions."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_028",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A connected graph has 6 vertices and 5 edges. What is it?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "A tree",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "A complete graph",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "A cycle",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Disconnected",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "A connected graph with v-1 edges is a tree."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_029",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "How many diagonals does a convex polygon with 8 vertices have?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "28",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "40",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "20",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "A v-vertex polygon has v(v-3)/2 diagonals."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_030",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Discrete Mathematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "How many length-6 bit strings have no consecutive 1s?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "32",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "36",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "34",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "64",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The count follows the Fibonacci recurrence, with initial values 2 and 3."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_031",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Find the determinant of diag(2,3).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The determinant is the product of diagonal entries."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_032",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "What is the rank of the 3 by 3 identity matrix?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "All n rows are linearly independent."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_033",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Find the dot product of (1,4) and (4,-1).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "17",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "-4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The products add to n-n=0."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_034",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Find the trace of diag(2,5,4).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "11",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "9",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Trace is the sum of diagonal entries."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_035",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Find the eigenvalues of diag(6,2).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1 and 7",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6 and 2",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "8 and 0",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6 and 6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A diagonal matrix has its diagonal entries as eigenvalues."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_036",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Find det([[1,1],[1,3]]).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "-2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The determinant is n+1-1=n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_037",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 3 by 4 matrix has rank 2. Find its nullity.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Nullity is number of columns minus rank: 4-2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_038",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 2 by 2 matrix has eigenvalues 4 and 2. Find its determinant.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The determinant is the product of eigenvalues."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_039",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Find the inverse of 5I.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "I",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "(1/5)I",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "5I",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "-5I",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The inverse of a nonzero scalar multiple of I is its reciprocal multiple."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_040",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Find the trace of diag(6,0,2).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Trace sums the diagonal entries."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_041",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 3 by 4 matrix has rank 3. Find its nullity.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Rank-nullity gives 4-3=1."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_042",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For a real symmetric matrix, eigenvectors with distinct eigenvalues are:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Always zero",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Linearly dependent",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Orthogonal",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Identical",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Distinct eigenspaces of a real symmetric matrix are orthogonal."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_043",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 3 by 3 matrix has determinant 4; one row is multiplied by 4. Find the new determinant.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "16",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "8",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Scaling one row scales the determinant by four."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_044",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "If det(A)=5, find det(A inverse).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1/5",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "-5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The determinant of an inverse is the reciprocal determinant."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_045",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Linear Algebra",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 2 by 2 matrix has eigenvalues 6 and 2. Find its trace.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Trace equals the sum of eigenvalues."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_046",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "For y'=3, y(0)=0, one Euler step of size 2 estimates y(2) as:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "7",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "3",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Euler update is y1=y0+h*3=3n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_047",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Use a forward difference with h=1 to estimate d(x^2)/dx at x=3.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "9",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "7",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "((n+1)^2-n^2)=2n+1."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_048",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "True value is 10 and approximation is 9.7. Find absolute error.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.3",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.03",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.7",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1.3",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Absolute error is |9.7-10|=0.3."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_049",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Use one trapezoid panel to approximate integral of x on [0,5].",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "25",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2.5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "12.5",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Area estimate is width times average endpoint value."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_050",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "One Newton step for sqrt(36) from x0=7 gives:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "7",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5.142857142857143",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6.071428571428571",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Newton update is one half of x0 plus N/x0."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_051",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Find the midpoint of bisection interval [2,6].",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The midpoint is the average of the endpoints."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_052",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "An order-3 method halves its step. By what factor does leading error decrease?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "16",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Error scales as h^3, so halving h divides it by 8."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_053",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "One Newton step for sqrt(16) from x0=5 gives:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3.2",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4.1",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Newton square-root iteration is (x+N/x)/2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_054",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Use one trapezoid panel to approximate integral of x^2 on [0,5].",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "25",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "125",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "62.5",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "41.666666666666664",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The one-panel estimate is n*(0+n^2)/2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_055",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Composite Simpson 1/3 rule requires the number of subintervals to be:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "A multiple of 3 only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Even",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Odd",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Prime",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Simpson 1/3 rule processes subintervals in pairs."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_056",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "If |g'| is bounded by 0.2 on a closed interval, what does contraction imply?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Convergence to a unique fixed point",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Divergence is guaranteed",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Every point is fixed",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "No conclusion",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "A contraction has one fixed point and iteration converges to it."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_057",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Bisection starts with width 8. How many halvings reduce width to 1?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Each bisection halves interval width."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_058",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "If a fourth-order method halves h, by what factor does leading error decrease?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "32",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "16",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "An h^4 error decreases by 2^4."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_059",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Near a simple root, Newton iteration has what local convergence order?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Newton's method is locally quadratic at a simple root."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_060",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Numerical Methods",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Approximation is 2.01 and exact value is 2. Find relative error.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.005",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.01",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.05",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Relative error is |2.01-2|/2=0.005."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_061",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A fair die is rolled. Find probability its result exceeds 2.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2/6",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1/6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4/6",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Count outcomes above the threshold and divide by six."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_062",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "If P(A)=3/10, find P(not A).",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4/10",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "7/10",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "3/10",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Complement probability is one minus P(A)."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_063",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A Bernoulli variable has success probability 0.3. Find its expectation.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.3",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.7",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A Bernoulli expectation equals the success probability."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_064",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Two fair coins are tossed. Find probability of exactly one head.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1/2",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/4",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3/4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "HT and TH are two of four outcomes."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_065",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A bag has 6 red and 8 blue balls. Find probability of red on one draw.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1/2",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "8/14",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6/12",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6/14",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Probability is red count divided by total count."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_066",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Two fair dice are rolled. Probability their sum is 7?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1/3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1/6",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "1/12",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Six ordered pairs out of 36 sum to seven."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_067",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "X is 0 with probability 0.4 and 1 otherwise. Find E[X].",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.6",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "E[X]=0*0.4+1*0.6=0.6."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_068",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Independent events have probabilities 1/2 and 1/3. Find probability both occur.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1/6",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "5/6",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1/2",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1/3",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Independence means multiply probabilities."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_069",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A binomial variable has 5 trials and p=1/2. Find its mean.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1.25",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2.5",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Binomial mean equals np."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_070",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Disease prevalence is 0.1; sensitivity is 0.8 and false positive rate is 0.2. Given a positive test, find disease probability.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4/13",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Bayes rule gives .08/(.08+.18)=4/13."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_071",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A fair coin is tossed until the first head. Find expected tosses.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.5",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A geometric waiting time has mean 1/p=2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_072",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Independent variables have variances 3 and 2. Find variance of their sum.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Independent variances add."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_073",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Two independent events each have probability 1/3. Find probability at least one occurs.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2/3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/9",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4/9",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "5/9",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Complement gives 1-(2/3)^2=5/9."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_074",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A binomial variable has 5 trials and p=1/2. Find its variance.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.5",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1.25",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "2.5",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Binomial variance=np(1-p)=n/4."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_075",
+      "exam_code": "GATE",
+      "subject_name": "Mathematics",
+      "topic_name": "Probability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A box has 3 red and 2 blue balls. Two are drawn without replacement. Probability both are red?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1/5",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3/10",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "9/25",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1/2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Probability is (3/5)*(2/4)=3/10."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_076",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A table shows 16 items in A and 11 in B. Find their combined total.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "27",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "28",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "176",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "5",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Add the two entries: 16+11=27."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_077",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A table shows 18 items in A and 12 in B. How many more are in A?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "30",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "-6",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "7",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Subtract B from A: 18-12=6."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_078",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Three branches serve 20, 13, and 10 customers. Find the average.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "21.5",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "10.75",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "14.333333333333334",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "43",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Add the three counts and divide by three."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_079",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Of 36 total items, category A has 22. What percentage belongs to A?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "50%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "61.1%",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "38.9%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "157.1%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A share equals category count divided by total, times 100."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_080",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A table records A=24 and B=15. Express A:B in lowest terms.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8:5",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "15:24",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "39:1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "24:16",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Divide both entries by their greatest common divisor."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_081",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Output rises from 26 to 32. What is the percentage increase?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "18.8%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "433.3%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "23.1%",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Percentage increase is change divided by original, times 100."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_082",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Category C has 14 of 59 reported items. What fraction is in C?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "17/59",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "45/59",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "14/59",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "28/59",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The fraction is the category count over the grand total."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_083",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Complete the sequence: 2, 5, 8, __.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "11",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "10",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "14",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Terms increase by three."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_084",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "All roses are flowers. Which must be true?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Every rose is a flower",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Every flower is a rose",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "No rose is a flower",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Some roses are not flowers",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "This is exactly the given subset relation."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_085",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A is taller than B; B is taller than C. Who is shortest?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "A",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "B",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Cannot be determined",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "C",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The order is A>B>C."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_086",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "In a code each letter advances one place. Encode DOG.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "EOG",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "FPH",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "EPH",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "CNG",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Advance D, O, and G by one letter."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_087",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "At 3:00, what is the smaller angle between clock hands?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "180 degrees",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "90 degrees",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "60 degrees",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "120 degrees",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The hands point to 12 and 3."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_088",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which item is not a two-dimensional geometric figure: square, triangle, circle, or 7?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "7",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "square",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "triangle",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "circle",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Square, triangle, and circle are two-dimensional figures; 7 is a numeral, not a geometric figure."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_089",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "What is 10% of 200?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "40",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "180",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "20",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Multiply 200 by the percentage as a decimal."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_090",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Two quantities are in ratio 2:3 and sum to 15. Find the smaller.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "15",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "9",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Five parts total 5n, hence the smaller is 2n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_091",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Find the average of 4, 6, and 8.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "7",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The equally spaced numbers average to the middle one."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_092",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A vehicle travels 50 km in 2 hours. Find average speed.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "25",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "50",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "100",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "10",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Speed is distance divided by time."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_093",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "An item priced at 60 has a 10% discount. Find sale price.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "50",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "48",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "66",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "54",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "A 10% reduction leaves 90% of the price."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_094",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which item is three-dimensional: square, triangle, circle, or cube?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "700",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "14",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Cube",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "35",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Square, triangle, and circle are two-dimensional figures; a cube is three-dimensional."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_095",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Choose the closest meaning of 'concise'.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Decorative",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Brief",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Lengthy",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Unclear",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Concise means brief."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_096",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Choose the opposite of 'scarce'.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Abundant",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Rare",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Limited",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Insufficient",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Abundant is the opposite of scarce."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_097",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Choose the correctly spelled word.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Accomodation",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Acommodation",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Accommadation",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Accommodation",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The standard spelling has double c and double m."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_098",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Choose the grammatically correct sentence.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Each report are complete",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Each of report is complete",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Each report is complete",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Each reports are complete",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Each is singular and takes a singular verb."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_099",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Complete the analogy: seed : plant :: egg : __.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "feather",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "bird",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "nest",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "shell",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A seed may develop into a plant; an egg may develop into a bird."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_100",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Choose the word closest in meaning to 'vigilant'.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Watchful",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Careless",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Sleepy",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Unaware",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Vigilant means watchful and alert."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_101",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A store sells 16 units at $2 each and 11 units at $4 each. Find average revenue per unit.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3.00",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "13.50",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "76.00",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2.81",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Weighted average is total revenue divided by total units."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_102",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A value changes from 18 to 23. Find percentage growth.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "360.0%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "27.8%",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "21.7%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Divide the increase by the original value."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_103",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "The ratio of A=20 to B=13 is what in simplest integer form?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1:1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "20:13",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "13:20",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "20:14",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Reduce both values using their greatest common divisor."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_104",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A survey records 22 urban and 14 rural responses. How many more urban responses are there?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "36",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "-8",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "22",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Find the difference between the two counts."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_105",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A machine produces 24 parts in 6 hours. What is its hourly rate?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "144",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "18",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.25",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4.00",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Rate equals output divided by elapsed hours."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_106",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "An index rises from 26 to 52. By what percent did it rise?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "200%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "10%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "100%",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "50%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The increase equals the starting value, so the rise is 100%."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_107",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Three teams score 28, 17, and 14. Find the median score.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "59",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "17",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "14",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "28",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The median is the middle value after sorting."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_108",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "If today is Tuesday, what day is 2 days later?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Friday",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Monday",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Tuesday",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Sunday",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Reduce the offset modulo seven and count from Tuesday."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_109",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "In a group, 19 study math, 15 study physics, and 6 study both. How many study either?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "34",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "29",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "28",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Inclusion-exclusion adds the group counts and subtracts the overlap."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_110",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Find the next term: 4, 8, 14, 22, __.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "34",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "28",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "32",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "30",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Successive differences are 4, 6, 8, then 10."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_111",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A is the brother of B; B is the mother of C. How is A related to C?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Grandfather",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Maternal uncle",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Father",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Brother",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A is the male sibling of C's mother."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_112",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Five people sit in a row. P is left of Q, and Q is left of R. What must hold?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "P is left of R",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "R is left of P",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "P sits beside R",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Q is at an end",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The left-of relation is transitive."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_113",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "In a race, Mira finishes ahead of 7 runners and behind 3 runners. How many runners are there?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "21",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "11",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "There are the runners ahead and behind Mira, plus Mira herself."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_114",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A sum of 200 grows by 10% yearly, compounded. Find value after 2 years.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "220",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "241",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "242",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "240",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Compound value is principal times 1.1 squared."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_115",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A completes a job in 3 days and B in 5 days. What fraction do they complete together per day?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.2000",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.5333",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "1/8",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.3333",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Add their work rates, 1/n and 1/(n+2)."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_116",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 120 m train passes a pole in 4 seconds. Find speed in m/s.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "30.00",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "480",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.03",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "124",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Speed equals length divided by time."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_117",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "The mean of 5 values is 12. Replacing 8 by 18 changes the mean to what?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "10.00",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "22",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "14.00",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The total rises by 10, so mean rises by 10/n."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_118",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A map scale is 1:6000. What ground distance does 3 cm represent, in metres?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "18000",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "18",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "6",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "At this scale each centimetre represents n metres."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_119",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 20% discount is applied to a price of 700. Find the sale price.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "700",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "560",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "140",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "630",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Pay 80% of the original price."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_120",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Choose the best connector: 'The route was longer; __, it was safer.'",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "however",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "therefore",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "similarly",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "because",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The clauses contrast, so however fits."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_121",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Choose the sentence without a dangling modifier.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "After reviewing the data, the report was written",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Reviewing the data, the report seemed clear",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "After the data reviewed, Maya wrote",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "After reviewing the data, Maya wrote the report",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Maya is the person reviewing the data."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_122",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Choose a synonym for 'mitigate'.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Ignore",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Predict",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Lessen",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Intensify",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Mitigate means make less severe."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_123",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Choose the correctly punctuated sentence.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "The results which were preliminary, were shared",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "The results, which were preliminary, were shared",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "The results which, were preliminary, were shared",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "The results, which were preliminary were shared",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A nonrestrictive clause is enclosed by commas."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_124",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Choose the best word: 'The evidence was __, so the claim remained uncertain.'",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "inconclusive",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "conclusive",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "irrelevant",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Inconclusive evidence does not settle the claim."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_125",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Choose the word closest in meaning to 'ubiquitous'.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Rare",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Hidden",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Temporary",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Widespread",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Ubiquitous means present or found everywhere."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_126",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A value rises by 10% and then falls by 10%. Find the net change.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1% increase",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "10% decrease",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1% decrease",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "No change",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The multiplier 1.1 times 0.9 equals 0.99."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_127",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Groups of sizes 18 and 12 have average values 20 and 30. Find the combined weighted average.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "720.00",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "24.00",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "25.00",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1.67",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Combine totals and divide by the combined group size."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_128",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A table gives A=20, B=13, C=10. By how many does A exceed the average of B and C?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8.5",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "7",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "10",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "11.5",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Compute A minus the mean of B and C."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_129",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Sales are 22 in period 1 and 30 in period 2. Find growth as a percent of period 1.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "26.7%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "8%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "275.0%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "36.4%",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Growth rate is 8 divided by the initial value, times 100."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_130",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "If 24 of 39 respondents choose option A, what percentage choose B?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "62.5%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "50%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "38.5%",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "61.5%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Option B share is b over the total times 100."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_131",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Two branches sell 100 and 300 units in year 1, then 150 and 330 in year 2. By how many percentage points does the unweighted mean branch growth overstate the actual combined growth?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10 percentage points",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "5 percentage points",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "20 percentage points",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "30 percentage points",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Branch growth rates are 50% and 10%, whose unweighted mean is 30%. Combined sales rise from 400 to 480, or 20%. The overstatement is 10 percentage points."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_132",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Data Interpretation",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Two regions have totals 28 and 17 over populations 8 and 10. Find their combined rate per person.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2.50",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "3.50",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1.70",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2.25",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Divide combined total by combined population."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_133",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "All analysts are graduates. No graduate is under 18. Which follows?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "All graduates are analysts",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Some analysts are under 18",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "No one over 18 is an analyst",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "No analyst is under 18",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Analysts are a subset of graduates, none under 18."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_134",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A task is done by A or B. A does it only if C is absent. C is present. Who must do it?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "C",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Cannot be determined",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "B",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "A",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "C's presence rules out A, so B must do it."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_135",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Each of 6 teams plays every other once. How many matches?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "15",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "30",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "24",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "There is one match per unordered team pair."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_136",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "If the alarm sounds, the door locks. The door is unlocked. What follows?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "The alarm did not sound",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "The alarm sounded",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "The door is open",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Nothing can be inferred",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The contrapositive of alarm implies locked is unlocked implies no alarm."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_137",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Tasks W, X, Y, Z are ordered. W precedes X, X precedes Y, and Y precedes Z. Which must be first?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "X",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Y",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Z",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "W",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The precedence chain forces W first."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_138",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Logical Reasoning",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "How many two-person committees can be chosen from 10 people?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1024",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "45",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "90",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Choose an unordered pair: C(n+3,2)."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_139",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A price increases by 10% then decreases by the same rate. Find the net change.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10% increase",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1% decrease",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "No change",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "10% decrease",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Successive equal changes leave a loss equal to the square of the rate."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_140",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A mixture has milk:water=5:1 in 12 L. Add 3 L water. Find new ratio.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10:5",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "5:4",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "12:5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "10:4",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Initially milk=10 and water=2; only water increases."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_141",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A pipe fills a tank in 4 hours and a drain empties it in 8 hours. How long to fill with both open?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "16",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Net rate is 1/n minus 1/(2n), or 1/(2n)."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_142",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An investment earns simple interest at 25% for 2 years. What fraction of principal is interest?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1.00",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.50",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.25",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Interest fraction is rate times time."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_143",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A rectangle has perimeter 24 and length 8. Find its width.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Half-perimeter is 2n; width=2n-(n+2)=n-2."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_144",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Quantitative Aptitude",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A retailer marks an item 40% above cost, then gives successive discounts of 10% and 5%. What is the resulting profit percentage on cost?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "19.7%",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "25%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "20%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "15%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Taking cost as 100, the marked price is 140. After discounts the selling price is 140×0.90×0.95=119.7, so profit is 19.7% of cost."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_145",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Choose the sentence that expresses concession clearly.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Because the sample was small, the pattern was consistent although",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "The sample was small, therefore the pattern although consistent",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "The sample was small, whereas the pattern because consistent",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Although the sample was small, the pattern was consistent",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Although correctly marks a concession."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_146",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "'Not merely costly but also ineffective' expresses:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "A comparison of policies",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "A condition and result",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Two related negative qualities",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "A cause and effect",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The construction adds a second quality."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_147",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Replace 'discussed about the proposal' with:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "had discussed about proposal",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "discussed the proposal",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "discussed on the proposal",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "discussed for the proposal",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Discuss takes a direct object."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_148",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Valid inference: No device that failed inspection was shipped. Unit K was shipped.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Unit K did not fail inspection",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Unit K passed every possible test",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Every inspected unit was shipped",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "No shipped unit was inspected",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Failure at inspection precludes shipping; K shipped, so it did not fail."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_149",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Choose the least ambiguous sentence.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "The manager told Ravi his draft needed revision",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "The manager told him his draft needed revision",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "The manager said his draft needed revision to Ravi",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "The manager told Ravi that Ravi's draft needed revision",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Naming the draft's owner removes pronoun ambiguity."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_150",
+      "exam_code": "GATE",
+      "subject_name": "General Aptitude",
+      "topic_name": "Verbal Ability",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Choose the sentence with correct parallel structure.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "The role requires to plan, testing, and documentation",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "The role requires planning, to test, and documenting",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "The role requires planning, testing, and documenting",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "The role requires planning, testing, and to document",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The three items use parallel gerund forms."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_151",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Algorithms",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Worst-case binary search time on a sorted array?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "O(1)",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "O(log n)",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "O(n)",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "O(n log n)",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Each comparison halves the remaining interval."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_152",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Algorithms",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Merge sort follows which paradigm?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Dynamic programming only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Backtracking",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Divide and conquer",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Greedy",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "It recursively sorts halves then merges them."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_153",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Algorithms",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Solve T(n)=2T(n/2)+n asymptotically.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Θ(n)",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Θ(n²)",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Θ(log n)",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Θ(n log n)",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The Master theorem gives Θ(n log n)."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_154",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Algorithms",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A connected graph has distinct edge weights. Its MST is:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Unique",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Always a path",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Possibly cyclic",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Disconnected",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Distinct edge weights ensure a unique MST."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_155",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Algorithms",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Worst-case lower bound for comparison sorting is:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Ω(n²)",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Ω(n log n)",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Ω(n)",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Ω(log n)",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A comparison decision tree must distinguish n! orders."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_156",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Algorithms",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A directed graph has edges S→A=4, S→B=1, B→A=2, A→T=1, and B→T=7. Using Dijkstra from S, what is the shortest distance to T?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "7",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The route S→B→A→T has cost 1+2+1=4. The alternatives through A directly cost 5, and through B directly cost 8; thus 4 is shortest."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_157",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Networks",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which TCP/IP layer provides end-to-end process communication?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Link",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Internet",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Physical",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Transport",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Transport protocols provide process-to-process delivery."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_158",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Networks",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "What is the default HTTPS port?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "443",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "80",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "25",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "53",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "HTTPS conventionally uses port 443."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_159",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Networks",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Stop-and-wait uses 2 ms frame transmission and 10 ms one-way propagation; ACK time is negligible. Utilization?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1/10",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/11",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "1/6",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1/5",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Cycle is 2+20=22 ms; utilization is 2/22."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_160",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Networks",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "How many usable host addresses are in an IPv4 /26 subnet?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "30",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "126",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "62",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "64",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Six host bits give 64 addresses; exclude network and broadcast."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_161",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Networks",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Which TCP feature protects the receiver's buffer from overflow?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Congestion control",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Routing",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Checksum",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Receive-window flow control",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The advertised receive window limits unacknowledged data to buffer capacity."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_162",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Networks",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 2 Mbps link has 50 ms one-way delay. What is its bandwidth-delay product?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "100000 bits",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "40000 bits",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "50000 bits",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "200000 bits",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "2,000,000×0.05=100,000 bits."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_163",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Organization",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "How many values fit in an unsigned 8-bit integer?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "512",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "256",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "255",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "128",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "An 8-bit pattern has 2^8=256 possible values."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_164",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Organization",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which is fastest: registers, cache, or main memory?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Disk",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Cache",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Registers",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Main memory",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Registers are located within the processor and have the lowest access latency."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_165",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Organization",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A direct-mapped cache with 64 lines selects a line using:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Byte offset only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Tag only",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Entire address as data",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Block address modulo 64",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Index is block number modulo line count."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_166",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Organization",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A CPU runs 2 million instructions at 1 GHz. Base CPI is 1; 30% of instructions each add one load stall, and 20% are branches with a 15% misprediction rate and a 3-cycle penalty. Find execution time, assuming the classes are disjoint.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2.78 ms",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "2.60 ms",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2.40 ms",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3.00 ms",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Average CPI=1+(0.30×1)+(0.20×0.15×3)=1.39. Total cycles=2×10^6×1.39=2.78×10^6; at 10^9 cycles/s, time is 2.78 ms."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_167",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Organization",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "What is 8-bit two's-complement -5?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "00000101",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "11111011",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "10000101",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "11111010",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Invert 00000101 then add one."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_168",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Computer Organization",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 4-way cache has 128 lines. Number of sets?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "128",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "32",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "512",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Sets=lines/ways=128/4."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_169",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Database Management Systems",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which key uniquely identifies every row?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Foreign key",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "View",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Non-key attribute",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Primary key",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "A primary key uniquely identifies a tuple."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_170",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Database Management Systems",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which SQL clause filters rows before grouping?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "WHERE",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "HAVING",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "ORDER BY",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "SELECT",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "WHERE filters input rows; HAVING filters groups."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_171",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Database Management Systems",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For each nontrivial FD X→A, 3NF requires:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "No candidate key exists",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "X is a superkey or A is prime",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "A is always a key",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "X and A are non-prime",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "This is the defining 3NF condition."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_172",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Database Management Systems",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A schedule is conflict-serializable iff its precedence graph is:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Exactly one edge",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Self-looping",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Acyclic",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Complete",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "A directed cycle indicates no equivalent serial order."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_173",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Database Management Systems",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Which access pattern suits a B+ tree index?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Only exact text matching",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Arbitrary aggregate without scanning",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Updating unrelated rows",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Range search on ordered keys",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Ordered linked leaves enable efficient range traversal."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_174",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Database Management Systems",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Reading another transaction's uncommitted write risks:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Dirty read",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Phantom only",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Lost update only",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Non-repeatable write",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The writer could roll back after the value was observed."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_175",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Operating Systems",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Function calls are managed using which order?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Random order",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "LIFO",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "FIFO",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Priority order",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Calls return in last-in, first-out order."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_176",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Operating Systems",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which policy selects the smallest estimated next CPU burst?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "FCFS",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Priority inheritance",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Shortest-job-first",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Round robin",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "SJF selects the shortest estimated ready burst."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_177",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Operating Systems",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Which four conditions are necessary for deadlock in Coffman's model?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Paging, swapping, cache, and segmentation",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Starvation, aging, fairness, priority",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Atomicity, consistency, isolation, durability",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Mutual exclusion, hold-and-wait, no preemption, circular wait",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "All four Coffman conditions are required for deadlock."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_178",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Operating Systems",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "LRU with 3 frames has references 1,2,3,1,4. Which page is evicted?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Immediately before 4, 2 is the least recently used page."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_179",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Operating Systems",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "With three LRU frames initially empty, how many page faults occur for reference string 1, 2, 3, 1, 4, 2, 5?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "6",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "7",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "References 1,2,3 fault; 1 hits; 4 faults and evicts 2; 2 faults and evicts 3; 5 faults and evicts 1. Total: six faults."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_180",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Operating Systems",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A correct binary mutex permits how many processes in its critical section at once?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Two",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Unbounded",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "At most one",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Zero",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Mutual exclusion allows a single lock holder."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_181",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Programming and Data Structures",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A queue removes elements in which order?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "LIFO",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Sorted",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Random",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "FIFO",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "A queue removes the oldest inserted item first."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_182",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Programming and Data Structures",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Worst-case array access by index takes:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "O(1)",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "O(log n)",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "O(n)",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "O(n log n)",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Indexing computes an element address directly."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_183",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Programming and Data Structures",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A binary-tree node with no children is a:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Sibling",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Leaf",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Root",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Internal node",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A leaf has no children."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_184",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Programming and Data Structures",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Push 2, push 5, pop, push 7, pop, pop. What is the pop sequence?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5, 2, 7",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "7, 5, 2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "5, 7, 2",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "2, 5, 7",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "A stack removes the most recently pushed item."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_185",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Programming and Data Structures",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An AVL node's subtree heights may differ by:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "At most 2",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Exactly 0",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Any amount",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "At most 1",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "AVL balance factor magnitude is at most one."
+    },
+    {
+      "source_question_id": "QGENAI_GATE_186",
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_name": "Programming and Data Structures",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Insert 8, 3, 10, 1, 6, 14, and 4 in that order into an empty BST. What is its postorder traversal?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1, 4, 6, 3, 14, 10, 8",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1, 4, 3, 6, 14, 10, 8",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8, 3, 1, 6, 4, 10, 14",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1, 4, 6, 3, 10, 14, 8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The BST has root 8; its left subtree is rooted at 3 with children 1 and 6 (whose left child is 4), and its right subtree is rooted at 10 with right child 14. Postorder visits left, right, root: 1,4,6,3,14,10,8."
+    }
+  ]
+}

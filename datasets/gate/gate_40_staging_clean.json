@@ -1,0 +1,2410 @@
+{
+  "dataset_name": "QGenAI GATE CSE 40-question clean staging set",
+  "source_file": "questions-with-answers.json",
+  "source_basis": "Uploaded GATEQA questions-with-answers.json",
+  "scope": {
+    "exam": "GATE",
+    "subject": "Computer Science",
+    "question_type": "MCQ only",
+    "excluded_types": [
+      "MSQ",
+      "NAT",
+      "SUBJECTIVE",
+      "MTA"
+    ],
+    "image_questions_excluded": true
+  },
+  "selection_count": 40,
+  "selection_summary": {
+    "topics": {
+      "Programming and Data Structures": 7,
+      "Algorithms": 7,
+      "Operating Systems": 7,
+      "Computer Networks": 6,
+      "Database Management Systems": 7,
+      "Computer Organization": 6
+    },
+    "difficulties": {
+      "Easy": 12,
+      "Medium": 26,
+      "Hard": 2
+    },
+    "answer_sources": {
+      "question_uid": 32,
+      "manual_verified": 1,
+      "verified_reference_key": 2,
+      "manual_patch": 2,
+      "official_key": 3
+    }
+  },
+  "records": [
+    {
+      "staging_id": "GATE_CSE_001",
+      "source_question_id": "go:460832",
+      "source_exam_uid": "cse:2025:set2:main:q3",
+      "source_title": "GATE CSE 2025 | Set 2 | Question: 3",
+      "source_year": 2025,
+      "source_url": "https://gateoverflow.in/460832/gate-cse-2025-set-2-question-3",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "PROGRAMMING_DATA_STRUCTURES",
+      "topic_name": "Programming and Data Structures",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider a binary tree $T$ in which every node has either zero or two children. Let $n>0$ be the number of nodes in $T$. Which ONE of the following is the number of nodes in $T$ that have exactly two children?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\frac{n-2}{2} $",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\frac{n-1}{2}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\frac{n}{2}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\frac{n+1}{2}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$\\frac{n-1}{2}$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$\\frac{n-1}{2}$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B ($\\frac{n-1}{2}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_002",
+      "source_question_id": "go:118286",
+      "source_exam_uid": "cse:2017:set1:main:q6",
+      "source_title": "GATE CSE 2017 Set 1 | Question: 6",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/118286/gate-cse-2017-set-1-question-6",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "PROGRAMMING_DATA_STRUCTURES",
+      "topic_name": "Programming and Data Structures",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Let $T$ be a binary search tree with $15$ nodes. The minimum and maximum possible heights of $T$ are: Note: The height of a tree with a single node is $0$ .",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$4$ and $15$ respectively.",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$3$ and $14$ respectively.",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$4$ and $14$ respectively.",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$3$ and $15$ respectively.",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$3$ and $14$ respectively.",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$3$ and $14$ respectively.",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B ($3$ and $14$ respectively.). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_003",
+      "source_question_id": "go:422894",
+      "source_exam_uid": "cse:2024:set2:main:q3",
+      "source_title": "GATE CSE 2024 | Set 2 | Question: 3",
+      "source_year": 2024,
+      "source_url": "https://gateoverflow.in/422894/gate-cse-2024-set-2-question-3",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "PROGRAMMING_DATA_STRUCTURES",
+      "topic_name": "Programming and Data Structures",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider the following $\\text{C}$ program. Assume parameters to a function are evaluated from right to left. #include <stdio.h> int g(int p) { printf(\"%d\", p); return p; } int h(int q) { printf(\"%d\", q); return q; } void f(int x, int y) { g(x); h(y); } int main() { f(g(10), h(20)); } Which one of the following options is the CORRECT output of the above $\\text{C}$ program?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$20101020$",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "$10202010$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$20102010$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$10201020$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "$20101020$",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "$20101020$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A ($20101020$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_004",
+      "source_question_id": "go:357505",
+      "source_exam_uid": "cse:2021:set2:main:q35",
+      "source_title": "GATE CSE 2021 Set 2 | Question: 35",
+      "source_year": 2021,
+      "source_url": "https://gateoverflow.in/357505/gate-cse-2021-set-2-question-35",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "PROGRAMMING_DATA_STRUCTURES",
+      "topic_name": "Programming and Data Structures",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider the following $\\text{ANSI C}$ program: #include <stdio.h> #include <stdlib.h> struct Node{ int value; struct Node *next;}; int main( ) { struct Node *boxE, *head, *boxN; int index=0; boxE=head= (struct Node *) malloc(sizeof(struct Node)); head → value = index; for (index =1; index<=3; index++){ boxN = (struct Node *) malloc (sizeof(struct Node)); boxE → next = boxN; boxN → value = index; boxE = boxN; } for (index=0; index<=3; index++) { printf(“Value at index %d is %d\\n”, index, head → value); head = head → next; printf(“Value at index %d is %d\\n”, index+1, head → value); } } Which one of the following statements below is correct about the program?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Upon execution, the program creates a linked-list of five nodes",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Upon execution, the program goes into an infinite loop",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "It has a missing $\\textsf{return}$ which will be reported as an error by the compiler",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "It dereferences an uninitialized pointer that may result in a run-time error",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "correct_answer_text": "It dereferences an uninitialized pointer that may result in a run-time error",
+      "answer_key": {
+        "source_answer_letter": "D",
+        "correct_option_order": 4,
+        "correct_option": "It dereferences an uninitialized pointer that may result in a run-time error",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option D (It dereferences an uninitialized pointer that may result in a run-time error). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_005",
+      "source_question_id": "go:204076",
+      "source_exam_uid": "cse:2018:set1:main:q2",
+      "source_title": "GATE CSE 2018 | Question: 2",
+      "source_year": 2018,
+      "source_url": "https://gateoverflow.in/204076/gate-cse-2018-question-2",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "PROGRAMMING_DATA_STRUCTURES",
+      "topic_name": "Programming and Data Structures",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider the following C program: #include<stdio.h> struct Ournode{ char x, y, z; }; int main() { struct Ournode p={'1', '0', 'a'+2}; struct Ournode *q=&p; printf(\"%c, %c\", *((char*)q+1), *((char*)q+2)); return 0; } The output of this program is:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0, c",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "0, a+2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "'0', 'a+2'",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "'0', 'c'",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "0, c",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "0, c",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A (0, c). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_006",
+      "source_question_id": "go:118711",
+      "source_exam_uid": "cse:2017:set1:main:q8",
+      "source_title": "GATE CSE 2017 Set 1 | Question: 08",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/118711/gate-cse-2017-set-1-question-08",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "PROGRAMMING_DATA_STRUCTURES",
+      "topic_name": "Programming and Data Structures",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider the C code fragment given below. typedef struct node { int data; node* next; } node; void join(node* m, node* n) { node* p = n; while(p->next != NULL) { p = p->next; } p->next = m; } Assuming that m and n point to valid NULL-terminated linked lists, invocation of join will",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "append list m to the end of list n for all inputs.",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "either cause a null pointer dereference or append list m to the end of list n.",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "cause a null pointer dereference for all inputs.",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "append list n to the end of list m for all inputs.",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "either cause a null pointer dereference or append list m to the end of list n.",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "either cause a null pointer dereference or append list m to the end of list n.",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B (either cause a null pointer dereference or append list m to the end of list n.). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_007",
+      "source_question_id": "go:39667",
+      "source_exam_uid": "cse:2016:set1:main:q10",
+      "source_title": "GATE CSE 2016 Set 1 | Question: 10",
+      "source_year": 2016,
+      "source_url": "https://gateoverflow.in/39667/gate-cse-2016-set-1-question-10",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "PROGRAMMING_DATA_STRUCTURES",
+      "topic_name": "Programming and Data Structures",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "A queue is implemented using an array such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one of the following statements is CORRECT ($n$ refers to the number of items in the queue) ?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Both operations can be performed in $O(1)$ time.",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "At most one operation can be performed in $O(1)$ time but the worst case time for the operation will be $\\Omega (n)$.",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "The worst case time complexity for both operations will be $\\Omega (n)$.",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Worst case time complexity for both operations will be $\\Omega (\\log n)$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "Both operations can be performed in $O(1)$ time.",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "Both operations can be performed in $O(1)$ time.",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A (Both operations can be performed in $O(1)$ time.). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_008",
+      "source_question_id": "go:460072",
+      "source_exam_uid": "cse:2025:set1:main:q8",
+      "source_title": "GATE CSE 2025 | Set 1 | Question: 8",
+      "source_year": 2025,
+      "source_url": "https://gateoverflow.in/460072/gate-cse-2025-set-1-question-8",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "ALGORITHMS",
+      "topic_name": "Algorithms",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Let $G$ be any undirected graph with positive edge weights, and $T$ be a minimum spanning tree of $G$. For any two vertices, $u$ and $v$, let $d_{1}(u, v)$ and $d_{2}(u, v)$ be the shortest distances between $u$ and $v$ in $G$ and $T$, respectively. Which ONE of the options is CORRECT for all possible $G, T, u$ and $v$ ?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$d_{1}(u, v)=d_{2}(u, v)$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$d_{1}(u, v) \\leq d_{2}(u, v)$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$d_{1}(u, v) \\geq d_{2}(u, v)$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$d_{1}(u, v) \\neq d_{2}(u, v)$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$d_{1}(u, v) \\leq d_{2}(u, v)$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$d_{1}(u, v) \\leq d_{2}(u, v)$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B ($d_{1}(u, v) \\leq d_{2}(u, v)$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_009",
+      "source_question_id": "go:2444",
+      "source_exam_uid": "cse:1994:set1:main:q1-7-isro2017-14",
+      "source_title": "GATE CSE 1994 | Question: 1.7, ISRO2017-14",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/2444/gate-cse-1994-question-1-7-isro2017-14",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "ALGORITHMS",
+      "topic_name": "Algorithms",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "The recurrence relation that arises in relation with the complexity of binary search is:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$T(n) = 2T\\left(\\frac{n}{2}\\right)+k, \\text{ k is a constant }$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$T(n) = T\\left(\\frac{n}{2}\\right)+k, \\text{ k is a constant }$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$T(n) = T\\left(\\frac{n}{2}\\right)+\\log n$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$T(n) = T\\left(\\frac{n}{2}\\right)+n$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$T(n) = T\\left(\\frac{n}{2}\\right)+k, \\text{ k is a constant }$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$T(n) = T\\left(\\frac{n}{2}\\right)+k, \\text{ k is a constant }$",
+        "answer_source": "manual_verified"
+      },
+      "answer_source": "manual_verified",
+      "explanation": "Source answer key: Option B ($T(n) = T\\left(\\frac{n}{2}\\right)+k, \\text{ k is a constant }$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_010",
+      "source_question_id": "go:422811",
+      "source_exam_uid": "cse:2024:set1:main:q31",
+      "source_title": "GATE CSE 2024 | Set 1 | Question: 31",
+      "source_year": 2024,
+      "source_url": "https://gateoverflow.in/422811/gate-cse-2024-set-1-question-31",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "ALGORITHMS",
+      "topic_name": "Algorithms",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "An array $[82,101,90,11,111,75,33,131,44,93]$ is heapified. Which one of the following options represents the first three elements in the heapified array?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$82,90,101$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$82,11,93$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$131,11,93$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$131,111,90$",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "correct_answer_text": "$131,111,90$",
+      "answer_key": {
+        "source_answer_letter": "D",
+        "correct_option_order": 4,
+        "correct_option": "$131,111,90$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option D ($131,111,90$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_011",
+      "source_question_id": "go:204104",
+      "source_exam_uid": "cse:2018:set1:main:q30",
+      "source_title": "GATE CSE 2018 | Question: 30",
+      "source_year": 2018,
+      "source_url": "https://gateoverflow.in/204104/gate-cse-2018-question-30",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "ALGORITHMS",
+      "topic_name": "Algorithms",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Let $G$ be a simple undirected graph. Let $T_D$ be a depth first search tree of $G$. Let $T_B$ be a breadth first search tree of $G$. Consider the following statements. No edge of $G$ is a cross edge with respect to $T_D$. (A cross edge in $G$ is between two nodes neither of which is an ancestor of the other in $T_D$). For every edge $(u, v)$ of $G$, if $u$ is at depth $i$ and $v$ is at depth $j$ in $T_B$, then $\\mid i-j \\mid =1$. Which of the statements above must necessarily be true?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "I only",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "II only",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Both I and II",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Neither I nor II",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "I only",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "I only",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A (I only). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_012",
+      "source_question_id": "go:118703",
+      "source_exam_uid": "cse:2017:set1:main:q4",
+      "source_title": "GATE CSE 2017 Set 1 | Question: 04",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/118703/gate-cse-2017-set-1-question-04",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "ALGORITHMS",
+      "topic_name": "Algorithms",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider the following functions from positive integers to real numbers: $10$, $\\sqrt{n}$, $n$, $\\log_{2}n$, $\\frac{100}{n}$. The CORRECT arrangement of the above functions in increasing order of asymptotic complexity is:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\log_{2}n$, $\\frac{100}{n}$, $10$, $\\sqrt{n}$, $n$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\frac{100}{n}$, $10$, $\\log_{2}n$, $\\sqrt{n}$, $n$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$10$, $\\frac{100}{n}$, $\\sqrt{n}$, $\\log_{2}n$, $n$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\frac{100}{n}$, $\\log_{2}n$, $10$, $\\sqrt{n}$, $n$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$\\frac{100}{n}$, $10$, $\\log_{2}n$, $\\sqrt{n}$, $n$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$\\frac{100}{n}$, $10$, $\\log_{2}n$, $\\sqrt{n}$, $n$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B ($\\frac{100}{n}$, $10$, $\\log_{2}n$, $\\sqrt{n}$, $n$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_013",
+      "source_question_id": "go:39673",
+      "source_exam_uid": "cse:2016:set1:main:q14",
+      "source_title": "GATE CSE 2016 Set 1 | Question: 14",
+      "source_year": 2016,
+      "source_url": "https://gateoverflow.in/39673/gate-cse-2016-set-1-question-14",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "ALGORITHMS",
+      "topic_name": "Algorithms",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Let $G$ be a weighted connected undirected graph with distinct positive edge weights. If every edge weight is increased by the same value, then which of the following statements is/are TRUE? $P$: Minimum spanning tree of $G$ does not change. $Q$: Shortest path between any pair of vertices does not change.",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$P$ only",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "$Q$ only",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Neither $P$ nor $Q$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Both $P$ and $Q$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "$P$ only",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "$P$ only",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A ($P$ only). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_014",
+      "source_question_id": "go:925",
+      "source_exam_uid": "cse:2003:set1:main:q35",
+      "source_title": "GATE CSE 2003 | Question: 35",
+      "source_year": 2003,
+      "source_url": "https://gateoverflow.in/925/gate-cse-2003-question-35",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "ALGORITHMS",
+      "topic_name": "Algorithms",
+      "difficulty": "Hard",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider the following recurrence relation $T(1)=1$ $T(n+1) = T(n)+\\lfloor \\sqrt{n+1} \\rfloor$ for all $n \\geq 1$ The value of $T(m^2)$ for $m \\geq 1$ is",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\frac{m}{6}\\left(21m-39\\right)+4$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\frac{m}{6}\\left(4m^2-3m+5\\right)$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\frac{m}{2}\\left(3m^{2.5}-11m+20\\right)-5$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\frac{m}{6}\\left(5m^3-34m^2+137m-104\\right)+\\frac{5}{6}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$\\frac{m}{6}\\left(4m^2-3m+5\\right)$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$\\frac{m}{6}\\left(4m^2-3m+5\\right)$",
+        "answer_source": "verified_reference_key"
+      },
+      "answer_source": "verified_reference_key",
+      "explanation": "Source answer key: Option B ($\\frac{m}{6}\\left(4m^2-3m+5\\right)$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_015",
+      "source_question_id": "go:460076",
+      "source_exam_uid": "cse:2025:set1:main:q4",
+      "source_title": "GATE CSE 2025 | Set 1 | Question: 4",
+      "source_year": 2025,
+      "source_url": "https://gateoverflow.in/460076/gate-cse-2025-set-1-question-4",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "OPERATING_SYSTEMS",
+      "topic_name": "Operating Systems",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider a demand paging memory management system with $32$-bit logical address, $20$-bit physical address, and page size of $2048$ bytes. Assuming that the memory is byte addressable, what is the maximum number of entries in the page table?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$2^{21}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "$2^{20}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$2^{22}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$2^{24}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "$2^{21}$",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "$2^{21}$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A ($2^{21}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_016",
+      "source_question_id": "go:39559",
+      "source_exam_uid": "cse:2016:set2:main:q20",
+      "source_title": "GATE CSE 2016 Set 2 | Question: 20",
+      "source_year": 2016,
+      "source_url": "https://gateoverflow.in/39559/gate-cse-2016-set-2-question-20",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "OPERATING_SYSTEMS",
+      "topic_name": "Operating Systems",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "In which one of the following page replacement algorithms it is possible for the page fault rate to increase even when the number of allocated frames increases?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "LRU (Least Recently Used)",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "OPT (Optimal Page Replacement)",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "MRU (Most Recently Used)",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "FIFO (First In First Out)",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "correct_answer_text": "FIFO (First In First Out)",
+      "answer_key": {
+        "source_answer_letter": "D",
+        "correct_option_order": 4,
+        "correct_option": "FIFO (First In First Out)",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option D (FIFO (First In First Out)). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_017",
+      "source_question_id": "go:204083",
+      "source_exam_uid": "cse:2018:set1:main:q9",
+      "source_title": "GATE CSE 2018 | Question: 9",
+      "source_year": 2018,
+      "source_url": "https://gateoverflow.in/204083/gate-cse-2018-question-9",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "OPERATING_SYSTEMS",
+      "topic_name": "Operating Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "The following are some events that occur after a device controller issues an interrupt while process $L$ is under execution. P. The processor pushes the process status of $L$ onto the control stack Q. The processor finishes the execution of the current instruction R. The processor executes the interrupt service routine S. The processor pops the process status of $L$ from the control stack T. The processor loads the new PC value based on the interrupt Which of the following is the correct order in which the events above occur?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "QPTRS",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "PTRSQ",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "TRPQS",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "QTPRS",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "QPTRS",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "QPTRS",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A (QPTRS). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_018",
+      "source_question_id": "go:118307",
+      "source_exam_uid": "cse:2017:set1:main:q27",
+      "source_title": "GATE CSE 2017 Set 1 | Question: 27",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/118307/gate-cse-2017-set-1-question-27",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "OPERATING_SYSTEMS",
+      "topic_name": "Operating Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "A multithreaded program $P$ executes with $x$ number of threads and uses $y$ number of locks for ensuring mutual exclusion while operating on shared memory locations. All locks in the program are non-reentrant , i.e., if a thread holds a lock $l$, then it cannot re-acquire lock $l$ without releasing it. If a thread is unable to acquire a lock, it blocks until the lock becomes available. The minimum value of $x$ and the minimum value of $y$ together for which execution of $P$ can result in a deadlock are:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$x = 1, y = 2$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$x = 2, y = 1$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$x = 2, y = 2$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$x = 1, y = 1$",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "correct_answer_text": "$x = 1, y = 1$",
+      "answer_key": {
+        "source_answer_letter": "D",
+        "correct_option_order": 4,
+        "correct_option": "$x = 1, y = 1$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option D ($x = 1, y = 1$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_019",
+      "source_question_id": "go:39655",
+      "source_exam_uid": "cse:2016:set1:main:q20",
+      "source_title": "GATE CSE 2016 Set 1 | Question: 20",
+      "source_year": 2016,
+      "source_url": "https://gateoverflow.in/39655/gate-cse-2016-set-1-question-20",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "OPERATING_SYSTEMS",
+      "topic_name": "Operating Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider an arbitrary set of CPU-bound processes with unequal CPU burst lengths submitted at the same time to a computer system. Which one of the following process scheduling algorithms would minimize the average waiting time in the ready queue?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Shortest remaining time first",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Round-robin with the time quantum less than the shortest CPU burst",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Uniform random",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Highest priority first with priority proportional to CPU burst length",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "Shortest remaining time first",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "Shortest remaining time first",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A (Shortest remaining time first). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_020",
+      "source_question_id": "go:1464",
+      "source_exam_uid": "cse:1999:set1:main:q1-11-ugcnet-dec2015-ii-44",
+      "source_title": "GATE CSE 1999 | Question: 1.11, UGCNET-Dec2015-II: 44",
+      "source_year": 2015,
+      "source_url": "https://gateoverflow.in/1464/gate-cse-1999-question-1-11-ugcnet-dec2015-ii-44",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "OPERATING_SYSTEMS",
+      "topic_name": "Operating Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "System calls are usually invoked by using",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "a software interrupt",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "polling",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "an indirect jump",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "a privileged instruction",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "a software interrupt",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "a software interrupt",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A (a software interrupt). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_021",
+      "source_question_id": "go:1990",
+      "source_exam_uid": "cse:2014:set2:main:q31",
+      "source_title": "GATE CSE 2014 Set 2 | Question: 31",
+      "source_year": 2014,
+      "source_url": "https://gateoverflow.in/1990/gate-cse-2014-set-2-question-31",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "OPERATING_SYSTEMS",
+      "topic_name": "Operating Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider the procedure below for the Producer-Consumer problem which uses semaphores: semaphore n = 0; semaphore s = 1; void producer { while(true) { produce; semWait(s); addToBuffer; semSignal(s); semSignal(n); } } void consumer { while(true) { semWait(s); semWait(n); removeFromBuffer; semSignal(s); consume; } } Which one of the following is TRUE ?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "The producer will be able to add an item to the buffer, but the consumer can never consume it.",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "The consumer will remove no more than one item from the buffer.",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is empty.",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "The starting value for the semaphore $n$ must be $1$ and not $0$ for deadlock-free operation.",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "correct_answer_text": "Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is empty.",
+      "answer_key": {
+        "source_answer_letter": "C",
+        "correct_option_order": 3,
+        "correct_option": "Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is empty.",
+        "answer_source": "manual_patch"
+      },
+      "answer_source": "manual_patch",
+      "explanation": "Source answer key: Option C (Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is empty.). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_022",
+      "source_question_id": "go:460074",
+      "source_exam_uid": "cse:2025:set1:main:q6",
+      "source_title": "GATE CSE 2025 | Set 1 | Question: 6",
+      "source_year": 2025,
+      "source_url": "https://gateoverflow.in/460074/gate-cse-2025-set-1-question-6",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_NETWORKS",
+      "topic_name": "Computer Networks",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Identify the ONE CORRECT matching between the OSI layers and their corresponding functionalities as shown. $$\\begin{array}{|l|l|} \\hline & \\textbf{OSI Layers} && \\textbf{Functionalities} \\\\ \\hline (a) & \\text{Network Layer} & (I) & \\text{Packet Routing} \\\\ \\hline (b) & \\text{Transport Layer} & (II) & \\text{Framing and error handling} \\\\ \\hline (c) & \\text{Datalink layer} & (III) & \\text{Host to host communication} \\\\ \\hline \\end{array}$$",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\text{(a)-(I), (b)-(II), (c)-(III)}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\text{(a)-(I), (b)-(III), (c)-(II)}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\text{(a)-(II), (b)-(I), (c)-(III)}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\text{(a)-(III), (b)-(II), (c)-(I)}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$\\text{(a)-(I), (b)-(III), (c)-(II)}$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$\\text{(a)-(I), (b)-(III), (c)-(II)}$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B ($\\text{(a)-(I), (b)-(III), (c)-(II)}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_023",
+      "source_question_id": "go:118295",
+      "source_exam_uid": "cse:2017:set1:main:q15",
+      "source_title": "GATE CSE 2017 Set 1 | Question: 15",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/118295/gate-cse-2017-set-1-question-15",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_NETWORKS",
+      "topic_name": "Computer Networks",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "A sender $S$ sends a message $m$ to receiver $R$, which is digitally signed by $S$ with its private key. In this scenario, one or more of the following security violations can take place. $S$ can launch a birthday attack to replace $m$ with a fraudulent message $A$ third party attacker can launch a birthday attack to replace $m$ with a fraudulent message $R$ can launch a birthday attack to replace $m$ with a fraudulent message Which of the following are possible security violations?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "I and II only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "I only",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "II only",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "II and III only",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "I only",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "I only",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B (I only). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_024",
+      "source_question_id": "go:523113",
+      "source_exam_uid": null,
+      "source_title": "GATE CSE 2026 | Set 2 | Question: 33",
+      "source_year": 2026,
+      "source_url": "https://gateoverflow.in/523113/gate-cse-2026-set-2-question-33",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_NETWORKS",
+      "topic_name": "Computer Networks",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider the transmission of data bits $110001011$ over a link that uses Cyclic Redundancy Check (CRC) code for error detection. If the generator bit pattern is given to be $1001$, which one of the following options shows the remainder bit pattern appended to the data bits before transmission?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$011$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$101$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$000$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$100$",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "correct_answer_text": "$100$",
+      "answer_key": {
+        "source_answer_letter": "D",
+        "correct_option_order": 4,
+        "correct_option": "$100$",
+        "answer_source": "official_key"
+      },
+      "answer_source": "official_key",
+      "explanation": "Source answer key: Option D ($100$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_025",
+      "source_question_id": "go:460822",
+      "source_exam_uid": "cse:2025:set2:main:q13",
+      "source_title": "GATE CSE 2025 | Set 2 | Question: 13",
+      "source_year": 2025,
+      "source_url": "https://gateoverflow.in/460822/gate-cse-2025-set-2-question-13",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_NETWORKS",
+      "topic_name": "Computer Networks",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider a network that uses Ethernet and $IPv4$. Assume that $IPv4$ headers do not use any options field. Each Ethernet frame can carry a maximum of $1500$ bytes in its data field. A UDP segment is transmitted. The payload (data) in the UDPO segment is $7488$ bytes. Which ONE of the following choices has the CORRECT total number of fragments transmitted and the sixe of the last fragment including $IPv4$ header?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$5$ fragments $1488$ bytes",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$6$ fragments $88$ bytes",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$6$ fragments $108$ bytes",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$6$ fragments $116$ bytes",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "correct_answer_text": "$6$ fragments $116$ bytes",
+      "answer_key": {
+        "source_answer_letter": "D",
+        "correct_option_order": 4,
+        "correct_option": "$6$ fragments $116$ bytes",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option D ($6$ fragments $116$ bytes). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_026",
+      "source_question_id": "go:204087",
+      "source_exam_uid": "cse:2018:set1:main:q13",
+      "source_title": "GATE CSE 2018 | Question: 13",
+      "source_year": 2018,
+      "source_url": "https://gateoverflow.in/204087/gate-cse-2018-question-13",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_NETWORKS",
+      "topic_name": "Computer Networks",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Match the following: $$\\begin{array}{|l|l|}\\hline \\textbf{Field} & \\textbf{Length in bits} \\\\\\hline \\text{P. UDP Header's Port Number} & \\text{I. 48} \\\\ \\text{Q. Ethernet MAC Address} & \\text{II. 8} \\\\ \\text{R. IPv6 Next Header} & \\text{III. 32} \\\\ \\text{S. TCP Header's Sequence Number} & \\text{IV. 16} \\\\\\hline \\end{array}$$",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\text{P-III, Q-IV, R-II, S-I}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\text{P-II, Q-I, R-IV, S-III}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\text{P-IV, Q-I, R-II, S-III}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\text{P-IV, Q-I, R-III, S-II}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "correct_answer_text": "$\\text{P-IV, Q-I, R-II, S-III}$",
+      "answer_key": {
+        "source_answer_letter": "C",
+        "correct_option_order": 3,
+        "correct_option": "$\\text{P-IV, Q-I, R-II, S-III}$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option C ($\\text{P-IV, Q-I, R-II, S-III}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_027",
+      "source_question_id": "go:118313",
+      "source_exam_uid": "cse:2017:set1:main:q32",
+      "source_title": "GATE CSE 2017 Set 1 | Question: 32",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/118313/gate-cse-2017-set-1-question-32",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_NETWORKS",
+      "topic_name": "Computer Networks",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "A computer network uses polynomials over $GF(2)$ for error checking with $8$ bits as information bits and uses $x^{3}+x+1$ as the generator polynomial to generate the check bits. In this network, the message $01011011$ is transmitted as:",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$01011011010$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$01011011011$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$01011011101$",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "$01011011100$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "correct_answer_text": "$01011011101$",
+      "answer_key": {
+        "source_answer_letter": "C",
+        "correct_option_order": 3,
+        "correct_option": "$01011011101$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option C ($01011011101$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_028",
+      "source_question_id": "go:523141",
+      "source_exam_uid": null,
+      "source_title": "GATE CSE 2026 | Set 2 | Question: 5",
+      "source_year": 2026,
+      "source_url": "https://gateoverflow.in/523141/gate-cse-2026-set-2-question-5",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "DATABASE_MANAGEMENT_SYSTEMS",
+      "topic_name": "Database Management Systems",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "In the context of DBMS, consider the two sets $\\mathbf{T}$ and $\\mathbf{S}$ given below. \\[ \\renewcommand{\\arraystretch}{1.3} \\begin{array}{|l|l|} \\hline \\quad\\quad\\quad\\textbf{T} & \\quad\\quad\\quad\\textbf{S} \\\\ \\hline \\text{I: Logical schema} & \\text{L: Views} \\\\ \\text{II: Physical schema} & \\text{M: File organization and indexes} \\\\ \\text{III: External schema} & \\text{N: Relations} \\\\ \\hline \\end{array} \\] Which one of the following is the correct match from $\\mathbf{T}$ to $\\mathbf{S}$ ?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\mathrm{I}-\\mathrm{L}, \\mathrm{II}-\\mathrm{M}, \\mathrm{III}-\\mathrm{N}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\mathrm{I}-\\mathrm{M}, \\mathrm{II}-\\mathrm{L}, \\mathrm{III}-\\mathrm{N}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\mathrm{I}-\\mathrm{N}, \\mathrm{II}-\\mathrm{M}, \\mathrm{III}-\\mathrm{L}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\mathrm{I}-\\mathrm{N}, \\mathrm{II}-\\mathrm{L}, \\mathrm{III}-\\mathrm{M}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "correct_answer_text": "$\\mathrm{I}-\\mathrm{N}, \\mathrm{II}-\\mathrm{M}, \\mathrm{III}-\\mathrm{L}$",
+      "answer_key": {
+        "source_answer_letter": "C",
+        "correct_option_order": 3,
+        "correct_option": "$\\mathrm{I}-\\mathrm{N}, \\mathrm{II}-\\mathrm{M}, \\mathrm{III}-\\mathrm{L}$",
+        "answer_source": "official_key"
+      },
+      "answer_source": "official_key",
+      "explanation": "Source answer key: Option C ($\\mathrm{I}-\\mathrm{N}, \\mathrm{II}-\\mathrm{M}, \\mathrm{III}-\\mathrm{L}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_029",
+      "source_question_id": "go:460075",
+      "source_exam_uid": "cse:2025:set1:main:q5",
+      "source_title": "GATE CSE 2025 | Set 1 | Question: 5",
+      "source_year": 2025,
+      "source_url": "https://gateoverflow.in/460075/gate-cse-2025-set-1-question-5",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "DATABASE_MANAGEMENT_SYSTEMS",
+      "topic_name": "Database Management Systems",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "A schedule of three database transactions $T_{1}, T_{2}$, and $T_{3}$ is shown. $R_{i}(A)$ and $W_{i}(A)$ denote read and write of data item $A$ by transaction $T_{i}, i=1,2,3$. The transaction $T_{1}$ aborts at the end. Which other transaction(s) will be required to be rolled back? $$ R_{1}(X) W_{1}(Y) R_{2}(X) R_{2}(Y) R_{3}(Y) \\operatorname{ABORT}\\left(T_{1}\\right) $$",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Only $T_{2}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Only $T_{3}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Both $T_{2}$ and $T_{3}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Neither $T_{2}$ nor $T_{3}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "correct_answer_text": "Both $T_{2}$ and $T_{3}$",
+      "answer_key": {
+        "source_answer_letter": "C",
+        "correct_option_order": 3,
+        "correct_option": "Both $T_{2}$ and $T_{3}$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option C (Both $T_{2}$ and $T_{3}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_030",
+      "source_question_id": "go:204085",
+      "source_exam_uid": "cse:2018:set1:main:q11",
+      "source_title": "GATE CSE 2018 | Question: 11",
+      "source_year": 2018,
+      "source_url": "https://gateoverflow.in/204085/gate-cse-2018-question-11",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "DATABASE_MANAGEMENT_SYSTEMS",
+      "topic_name": "Database Management Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "In an Entity-Relationship (ER) model, suppose $R$ is a many-to-one relationship from entity set E1 to entity set E2. Assume that E1 and E2 participate totally in $R$ and that the cardinality of E1 is greater than the cardinality of E2. Which one of the following is true about $R$?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Every entity in E1 is associated with exactly one entity in E2",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Some entity in E1 is associated with more than one entity in E2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Every entity in E2 is associated with exactly one entity in E1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Every entity in E2 is associated with at most one entity in E1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "Every entity in E1 is associated with exactly one entity in E2",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "Every entity in E1 is associated with exactly one entity in E2",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A (Every entity in E1 is associated with exactly one entity in E2). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_031",
+      "source_question_id": "go:118296",
+      "source_exam_uid": "cse:2017:set1:main:q16",
+      "source_title": "GATE CSE 2017 Set 1 | Question: 16",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/118296/gate-cse-2017-set-1-question-16",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "DATABASE_MANAGEMENT_SYSTEMS",
+      "topic_name": "Database Management Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "The following functional dependencies hold true for the relational schema $R\\left \\{V,W,X,Y,Z \\right \\}$: V $\\rightarrow$ W VW $\\rightarrow$ X Y $\\rightarrow$ VX Y $\\rightarrow$ Z Which of the following is irreducible equivalent for this set of functional dependencies?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "V $\\rightarrow$ W V $\\rightarrow$ X Y $\\rightarrow$ V Y $\\rightarrow$ Z",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "V $\\rightarrow$ W W $\\rightarrow$ X Y $\\rightarrow$ V Y $\\rightarrow$ Z",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "V $\\rightarrow$ W V $\\rightarrow$ X Y $\\rightarrow$ V Y $\\rightarrow$ X Y $\\rightarrow$ Z",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "V $\\rightarrow$ W W $\\rightarrow$ X Y $\\rightarrow$ V Y $\\rightarrow$ X Y $\\rightarrow$ Z",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "V $\\rightarrow$ W V $\\rightarrow$ X Y $\\rightarrow$ V Y $\\rightarrow$ Z",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "V $\\rightarrow$ W V $\\rightarrow$ X Y $\\rightarrow$ V Y $\\rightarrow$ Z",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A (V $\\rightarrow$ W V $\\rightarrow$ X Y $\\rightarrow$ V Y $\\rightarrow$ Z). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_032",
+      "source_question_id": "go:39646",
+      "source_exam_uid": "cse:2016:set1:main:q23",
+      "source_title": "GATE CSE 2016 Set 1 | Question: 23",
+      "source_year": 2016,
+      "source_url": "https://gateoverflow.in/39646/gate-cse-2016-set-1-question-23",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "DATABASE_MANAGEMENT_SYSTEMS",
+      "topic_name": "Database Management Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "A database of research articles in a journal uses the following schema. $\\text{(VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, YEAR, PRICE)}$ The primary key is '$\\text{(VOLUME, NUMBER, STARTPAGE, ENDPAGE)}$ and the following functional dependencies exist in the schema. $\\begin{align*}&(\\text{VOLUME , NUMBER, STARTPAGE, ENDPAGE}) & \\rightarrow \\text{TITLE} \\\\ &(\\text{VOLUME, NUMBER}) & \\rightarrow \\text{ YEAR} \\\\ &(\\text{VOLUME, NUMBER, STARTPAGE, ENDPAGE}) &\\rightarrow \\text{PRICE} \\end{align*}$ The database is redesigned to use the following schemas $(\\text{VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, PRICE}) \\\\ \\text{(VOLUME, NUMBER, YEAR})$ Which is the weakest normal form that the new database satisfies, but the old one does not?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\text{1NF}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\text{2NF}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\text{3NF}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\text{BCNF}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$\\text{2NF}$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$\\text{2NF}$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B ($\\text{2NF}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_033",
+      "source_question_id": "go:8151",
+      "source_exam_uid": "cse:2015:set2:main:q32",
+      "source_title": "GATE CSE 2015 Set 2 | Question: 32",
+      "source_year": 2015,
+      "source_url": "https://gateoverflow.in/8151/gate-cse-2015-set-2-question-32",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "DATABASE_MANAGEMENT_SYSTEMS",
+      "topic_name": "Database Management Systems",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider two relations $R_1(A,B)$ with the tuples $(1,5), (3,7)$ and $R_2(A,C) = (1,7),(4,9)$. Assume that $R(A,B,C)$ is the full natural outer join of $R_1$ and $R_2$. Consider the following tuples of the form $(A,B,C):$ $a = (1,5,null), b=(1,null,7), c=(3,null,9), d=(4,7,null), e=(1,5,7), $ $ f=(3,7,null), g=(4,null,9).$ Which one of the following statements is correct?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$R$ contains $a, b, e, f, g$ but not $c, d$.",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$R$ contains all $a, b, c, d, e, f, g$.",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$R$ contains $e, f, g$ but not $a, b$.",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "$R$ contains $e$ but not $f, g$.",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "correct_answer_text": "$R$ contains $e, f, g$ but not $a, b$.",
+      "answer_key": {
+        "source_answer_letter": "C",
+        "correct_option_order": 3,
+        "correct_option": "$R$ contains $e, f, g$ but not $a, b$.",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option C ($R$ contains $e, f, g$ but not $a, b$.). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_034",
+      "source_question_id": "go:1331",
+      "source_exam_uid": "cse:2009:set1:main:q45",
+      "source_title": "GATE CSE 2009 | Question: 45",
+      "source_year": 2009,
+      "source_url": "https://gateoverflow.in/1331/gate-cse-2009-question-45",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "DATABASE_MANAGEMENT_SYSTEMS",
+      "topic_name": "Database Management Systems",
+      "difficulty": "Hard",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Let $R$ and $S$ be relational schemes such that $R=\\{a,b,c\\}$ and $S=\\{c\\}.$ Now consider the following queries on the database: $\\pi_{R-S}(r) - \\pi_{R-S} \\left (\\pi_{R-S} (r) \\times s - \\pi_{R-S,S}(r)\\right )$ $\\left\\{t \\mid t \\in \\pi_{R-S} (r) \\wedge \\forall u \\in s \\left(\\exists v \\in r \\left(u = v[S] \\wedge t = v\\left[R-S\\right]\\right )\\right )\\right\\}$ $\\left\\{t \\mid t \\in \\pi_{R-S} (r) \\wedge \\forall v \\in r \\left(\\exists u \\in s \\left(u = v[S] \\wedge t = v\\left[R-S\\right]\\right )\\right ) \\right\\}$ Select R.a,R.b From R,S Where R.c = S.c Which of the above queries are equivalent?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$1$ and $2$",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "$1$ and $3$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$2$ and $4$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$3$ and $4$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "$1$ and $2$",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "$1$ and $2$",
+        "answer_source": "verified_reference_key"
+      },
+      "answer_source": "verified_reference_key",
+      "explanation": "Source answer key: Option A ($1$ and $2$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_035",
+      "source_question_id": "go:523076",
+      "source_exam_uid": null,
+      "source_title": "GATE CSE 2026 | Set 1 | Question: 4",
+      "source_year": 2026,
+      "source_url": "https://gateoverflow.in/523076/gate-cse-2026-set-1-question-4",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_ORGANIZATION",
+      "topic_name": "Computer Organization",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Match each addressing mode in $\\textbf{List I}$ with a data element or an element of a data structure (in a high-level language) in $\\textbf{List II}$: \\[ \\begin{array}{|l|l|} \\hline {\\textbf{List I}} & {\\textbf{List II}} \\\\ \\hline \\hline P.\\ \\text{Immediate} & 1.\\ \\text{Element of an array} \\\\ \\hline Q.\\ \\text{Indirect} & 2.\\ \\text{Pointer} \\\\ \\hline R.\\ \\text{Base with index} & 3.\\ \\text{Element of a record} \\\\ \\hline S.\\ \\text{Base with offset/displacement} & 4.\\ \\text{Constant} \\\\ \\hline \\end{array} \\]",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\mathrm{P}-4, \\mathrm{Q}-3, \\mathrm{R}-1, \\mathrm{~S}-2$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\mathrm{P}-4, \\mathrm{Q}-2, \\mathrm{R}-1, \\mathrm{~S}-3$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\mathrm{P}-1, \\mathrm{Q}-4, \\mathrm{R}-3, \\mathrm{~S}-2$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\mathrm{P}-2, \\mathrm{Q}-3, \\mathrm{R}-1, \\mathrm{~S}-4$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$\\mathrm{P}-4, \\mathrm{Q}-2, \\mathrm{R}-1, \\mathrm{~S}-3$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$\\mathrm{P}-4, \\mathrm{Q}-2, \\mathrm{R}-1, \\mathrm{~S}-3$",
+        "answer_source": "official_key"
+      },
+      "answer_source": "official_key",
+      "explanation": "Source answer key: Option B ($\\mathrm{P}-4, \\mathrm{Q}-2, \\mathrm{R}-1, \\mathrm{~S}-3$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_036",
+      "source_question_id": "go:460080",
+      "source_exam_uid": "cse:2025:set1:main:q1",
+      "source_title": "GATE CSE 2025 | Set 1 | Question: 1",
+      "source_year": 2025,
+      "source_url": "https://gateoverflow.in/460080/gate-cse-2025-set-1-question-1",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 1",
+      "cse_set": 1,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_ORGANIZATION",
+      "topic_name": "Computer Organization",
+      "difficulty": "Easy",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Suppose a program is running on a non-pipelined single processor computer system. The computer is connected to an external device that can interrupt the processor asynchronously. The processor needs to execute the interrupt service routine (ISR) to serve this interrupt. The following steps (not necessarily in order) are taken by the processor when the interrupt arrives: The processor saves the content of the program counter. The program counter is loaded with the start address of the ISR. The processor finishes the present instruction. Which ONE of the following is the CORRECT sequence of steps?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\text{(iii), (i), (ii)}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\text{(i), (iii), (ii)}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\text{(i), (ii), (iii)}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\text{(iii), (ii), (i)}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "$\\text{(iii), (i), (ii)}$",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "$\\text{(iii), (i), (ii)}$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A ($\\text{(iii), (i), (ii)}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_037",
+      "source_question_id": "go:302847",
+      "source_exam_uid": "cse:2019:set1:main:q1",
+      "source_title": "GATE CSE 2019 | Question: 1",
+      "source_year": 2019,
+      "source_url": "https://gateoverflow.in/302847/gate-cse-2019-question-1",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_ORGANIZATION",
+      "topic_name": "Computer Organization",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "A certain processor uses a fully associative cache of size $16$ kB, The cache block size is $16$ bytes. Assume that the main memory is byte addressable and uses a $32$-bit address. How many bits are required for the Tag and the Index fields respectively in the addresses generated by the processor?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$24$ bits and $0$ bits",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$28$ bits and $4$ bits",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$24$ bits and $4$ bits",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$28$ bits and $0$ bits",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "correct_answer_text": "$28$ bits and $0$ bits",
+      "answer_key": {
+        "source_answer_letter": "D",
+        "correct_option_order": 4,
+        "correct_option": "$28$ bits and $0$ bits",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option D ($28$ bits and $0$ bits). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_038",
+      "source_question_id": "go:204108",
+      "source_exam_uid": "cse:2018:set1:main:q34",
+      "source_title": "GATE CSE 2018 | Question: 34",
+      "source_year": 2018,
+      "source_url": "https://gateoverflow.in/204108/gate-cse-2018-question-34",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": null,
+      "cse_set": null,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_ORGANIZATION",
+      "topic_name": "Computer Organization",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "The size of the physical address space of a processor is $2^P$ bytes. The word length is $2^W$ bytes. The capacity of cache memory is $2^N$ bytes. The size of each cache block is $2^M$ words. For a $K$-way set-associative cache memory, the length (in number of bits) of the tag field is",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$P-N- \\log_2K$",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "$P-N+ \\log_2 K$",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "$P-N-M-W- \\log_2 K$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$P-N-M-W+ \\log_2 K$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "correct_answer_text": "$P-N+ \\log_2 K$",
+      "answer_key": {
+        "source_answer_letter": "B",
+        "correct_option_order": 2,
+        "correct_option": "$P-N+ \\log_2 K$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option B ($P-N+ \\log_2 K$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_039",
+      "source_question_id": "go:118371",
+      "source_exam_uid": "cse:2017:set2:main:q29",
+      "source_title": "GATE CSE 2017 Set 2 | Question: 29",
+      "source_year": 2017,
+      "source_url": "https://gateoverflow.in/118371/gate-cse-2017-set-2-question-29",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 2",
+      "cse_set": 2,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_ORGANIZATION",
+      "topic_name": "Computer Organization",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "In a two-level cache system, the access times of $L_1$ and $L_2$ caches are $1$ and $8$ clock cycles, respectively. The miss penalty from the $L_2$ cache to main memory is $18$ clock cycles. The miss rate of $L_1$ cache is twice that of $L_2$. The average memory access time (AMAT) of this cache system is $2$ cycles. The miss rates of $L_1$ and $L_2$ respectively are",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$0.111$ and $0.056$",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "$0.056$ and $0.111$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$0.0892$ and $0.1784$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$0.1784$ and $0.0892$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "$0.111$ and $0.056$",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "$0.111$ and $0.056$",
+        "answer_source": "question_uid"
+      },
+      "answer_source": "question_uid",
+      "explanation": "Source answer key: Option A ($0.111$ and $0.056$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    },
+    {
+      "staging_id": "GATE_CSE_040",
+      "source_question_id": "go:8410",
+      "source_exam_uid": "cse:2015:set3:main:q14",
+      "source_title": "GATE CSE 2015 Set 3 | Question: 14",
+      "source_year": 2015,
+      "source_url": "https://gateoverflow.in/8410/gate-cse-2015-set-3-question-14",
+      "paper_scope": "official_cse",
+      "source_branch": "CSE",
+      "source_session": "Set 3",
+      "cse_set": 3,
+      "exam_code": "GATE",
+      "subject_name": "Computer Science",
+      "topic_code": "COMPUTER_ORGANIZATION",
+      "topic_name": "Computer Organization",
+      "difficulty": "Medium",
+      "difficulty_source": "source_tag",
+      "question_type": "MCQ",
+      "question_type_basis": "source record is MCQ with one answer key and four options",
+      "question_text": "Consider a machine with a byte addressable main memory of $2^{20}$ bytes, block size of $16$ bytes and a direct mapped cache having $2^{12}$ cache lines. Let the addresses of two consecutive bytes in main memory be $\\textsf{(E201F)}_{16}$ and $\\textsf{(E2020)}_{16}$. What are the tag and cache line addresses ( in hex) for main memory address $\\textsf{(E201F)}_{16}$?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "$\\textsf{E, 201}$",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "$\\textsf{F, 201}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "$\\textsf{E, E20}$",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "$\\textsf{2, 01F}$",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "correct_answer_text": "$\\textsf{E, 201}$",
+      "answer_key": {
+        "source_answer_letter": "A",
+        "correct_option_order": 1,
+        "correct_option": "$\\textsf{E, 201}$",
+        "answer_source": "manual_patch"
+      },
+      "answer_source": "manual_patch",
+      "explanation": "Source answer key: Option A ($\\textsf{E, 201}$). The uploaded source dataset does not provide a written solution explanation.",
+      "question_status": "draft",
+      "active": false,
+      "review_status": "PENDING_REVIEW",
+      "review_flags": [
+        "SOURCE_HAS_ANSWER_KEY_BUT_NO_WRITTEN_SOLUTION"
+      ]
+    }
+  ],
+  "validation": {
+    "records": 40,
+    "all_mcq": true,
+    "all_four_options": true,
+    "single_correct_option_each": true,
+    "no_image_questions": true,
+    "question_stems_exclude_options": true
+  }
+}

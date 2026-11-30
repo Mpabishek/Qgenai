@@ -8,34 +8,62 @@ function Login({ onLogin }) {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
 
+  const [showForgotPassword, setShowForgotPassword] = useState(false)
+  const [resetEmail, setResetEmail] = useState('')
+  const [resetLoading, setResetLoading] = useState(false)
+  const [resetMessage, setResetMessage] = useState('')
+
   const handleLogin = async (e) => {
     e.preventDefault()
 
     setLoading(true)
     setError('')
 
-    const { data, error } = await supabase.auth.signInWithPassword({
-      email,
-      password,
-    })
-
-    if (error) {
-      setError(error.message)
-    } else {
+    try {
+      const { data, error } = await supabase.auth.signInWithPassword({
+        email,
+        password,
+      })
+      if (error) throw error
       onLogin(data.user)
+    } catch (loginError) {
+      setError(loginError.message || 'Unable to sign in. Please try again.')
+    } finally {
+      setLoading(false)
     }
+  }
 
-    setLoading(false)
+  const handleForgotPassword = async (e) => {
+    e.preventDefault()
+
+    setResetLoading(true)
+    setError('')
+    setResetMessage('')
+
+    try {
+      const { error } = await supabase.auth.resetPasswordForEmail(
+        resetEmail,
+        {
+          redirectTo: window.location.origin + '/reset-password',
+        }
+      )
+      if (error) throw error
+      setResetMessage(
+        'Password reset email sent. Check your inbox and follow the link to create a new password.'
+      )
+    } catch (resetError) {
+      setError(resetError.message || 'Unable to send the password reset email.')
+    } finally {
+      setResetLoading(false)
+    }
   }
 
   return (
     <div className="auth-page">
 
-      <div className="auth-background"></div>
+      <div className="auth-background" aria-hidden="true" />
 
       <div className="auth-container">
-
-        {/* BRAND */}
 
         <div className="auth-brand">
           <div className="auth-brand-mark">
@@ -47,126 +75,220 @@ function Login({ onLogin }) {
           </span>
         </div>
 
-
-        {/* CARD */}
-
         <div className="auth-card">
 
-          <div className="auth-header">
+          {!showForgotPassword ? (
 
-            <div className="auth-eyebrow">
-              WELCOME BACK
-            </div>
+            <>
+              <div className="auth-header">
 
-            <h1>
-              Continue your
-              <br />
-              preparation.
-            </h1>
+                <div className="auth-eyebrow">
+                  WELCOME BACK
+                </div>
 
-            <p>
-              Sign in to continue your personalized
-              competitive exam practice.
-            </p>
+                <h1>
+                  Continue your
+                  <br />
+                  preparation.
+                </h1>
 
-          </div>
+                <p>
+                  Sign in to continue your personalized
+                  competitive exam practice.
+                </p>
 
+              </div>
 
-          <form onSubmit={handleLogin}>
+              <form onSubmit={handleLogin}>
 
-            <div className="auth-field">
+                <div className="auth-field">
 
-              <label>
-                Email
-              </label>
+                  <label htmlFor="login-email">
+                    Email
+                  </label>
 
-              <input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="you@example.com"
-                required
-              />
+                  <input
+                    id="login-email"
+                    type="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    placeholder="you@example.com"
+                    autoComplete="email"
+                    required
+                  />
 
-            </div>
+                </div>
 
+                <div className="auth-field">
 
-            <div className="auth-field">
+                  <div className="password-label">
 
-              <div className="password-label">
-                <label>
-                  Password
-                </label>
+                    <label htmlFor="login-password">
+                      Password
+                    </label>
+
+                    <button
+                      type="button"
+                      className="forgot-password"
+                      onClick={() => {
+                        setShowForgotPassword(true)
+                        setResetEmail(email)
+                        setError('')
+                        setResetMessage('')
+                      }}
+                    >
+                      Forgot password?
+                    </button>
+
+                  </div>
+
+                  <input
+                    id="login-password"
+                    type="password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    placeholder="Enter your password"
+                    autoComplete="current-password"
+                    required
+                  />
+
+                </div>
+
+                {error && (
+                  <div className="auth-error" role="alert">
+                    {error}
+                  </div>
+                )}
+
+                <button
+                  className="auth-submit"
+                  type="submit"
+                  disabled={loading}
+                >
+                  {loading ? (
+                    'Signing in...'
+                  ) : (
+                    <>
+                      Sign in
+                      <span>→</span>
+                    </>
+                  )}
+                </button>
+
+              </form>
+
+              <div className="auth-divider">
+                <span></span>
+                <small>SECURE AUTHENTICATION</small>
+                <span></span>
+              </div>
+
+              <p className="auth-switch">
+                Don't have an account?
 
                 <button
                   type="button"
-                  className="forgot-password"
-                  onClick={() => {}}
+                  onClick={() => {
+                    window.dispatchEvent(
+                      new CustomEvent('qgenai-signup')
+                    )
+                  }}
                 >
-                  Forgot password?
+                  Create account
                 </button>
+              </p>
+            </>
+
+          ) : (
+
+            <>
+              <div className="auth-header">
+
+                <div className="auth-eyebrow">
+                  PASSWORD RESET
+                </div>
+
+                <h1>
+                  Reset your
+                  <br />
+                  password.
+                </h1>
+
+                <p>
+                  Enter your email address and we'll send
+                  you a secure link to create a new password.
+                </p>
+
               </div>
 
-              <input
-                type="password"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder="Enter your password"
-                required
-              />
+              <form onSubmit={handleForgotPassword}>
 
-            </div>
+                <div className="auth-field">
 
+                  <label htmlFor="reset-email">
+                    Email
+                  </label>
 
-            {error && (
-              <div className="auth-error">
-                {error}
-              </div>
-            )}
+                  <input
+                    id="reset-email"
+                    type="email"
+                    value={resetEmail}
+                    onChange={(e) => setResetEmail(e.target.value)}
+                    placeholder="you@example.com"
+                    autoComplete="email"
+                    required
+                  />
 
+                </div>
 
-            <button
-              className="auth-submit"
-              type="submit"
-              disabled={loading}
-            >
-              {loading ? (
-                'Signing in...'
-              ) : (
-                <>
-                  Sign in
-                  <span>→</span>
-                </>
-              )}
-            </button>
+                {error && (
+                  <div className="auth-error" role="alert">
+                    {error}
+                  </div>
+                )}
 
-          </form>
+                {resetMessage && (
+                  <div className="auth-success" role="status" aria-live="polite">
+                    {resetMessage}
+                  </div>
+                )}
 
+                <button
+                  className="auth-submit"
+                  type="submit"
+                  disabled={resetLoading}
+                >
+                  {resetLoading ? (
+                    'Sending...'
+                  ) : (
+                    <>
+                      Send reset link
+                      <span>→</span>
+                    </>
+                  )}
+                </button>
 
-          <div className="auth-divider">
-            <span></span>
-            <small>SECURE AUTHENTICATION</small>
-            <span></span>
-          </div>
+              </form>
 
+              <p className="auth-switch">
 
-          <p className="auth-switch">
-            Don't have an account?
+                <button
+                  type="button"
+                  onClick={() => {
+                    setShowForgotPassword(false)
+                    setError('')
+                    setResetMessage('')
+                  }}
+                >
+                  ← Back to sign in
+                </button>
 
-            <button
-              type="button"
-              onClick={() => {
-                window.dispatchEvent(
-                  new CustomEvent('qgenai-signup')
-                )
-              }}
-            >
-              Create account
-            </button>
-          </p>
+              </p>
+            </>
+
+          )}
 
         </div>
-
 
         <p className="auth-footer">
           QGenAI · Intelligent Competitive Exam Practice

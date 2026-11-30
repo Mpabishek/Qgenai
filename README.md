@@ -1,33 +1,33 @@
 # QGenAI
 
-QGenAI is an in-progress competitive-exam preparation platform. It will provide **AI-generated practice questions configured for a selected examination**, practice sessions, progress tracking, and personalised next-practice suggestions. Initial exam profiles will be JEE, NEET, GATE, and UPSC.
+QGenAI is a competitive-exam MCQ practice app for **JEE, NEET, and GATE**. It supports Easy, Medium, and Hard questions, Supabase authentication, saved practice sessions, and account-scoped performance analytics.
 
 > Exam-specific syllabus and examination-pattern data will be verified from authoritative sources before it is added. QGenAI does not claim to generate official examination questions.
 
-## Current foundation
+## Current capabilities
 
-The current application foundation is a real, small full-stack connection:
+- Users sign in and create accounts with Supabase Auth.
+- Practice loads existing MCQs from the configured Supabase question bank through the authenticated FastAPI API. Submissions are graded and saved as practice attempts.
+- Analytics reads the signed-in user's practice sessions and attempts under Supabase Row Level Security and shows session counts, answer accuracy, recent results, difficulty breakdown, and seven-day activity.
+- AI Tutor explains academic topics, supports follow-up chat, and can teach from the signed-in user's completed MCQ mistakes through a configured backend provider.
+- **Question generation does not use an AI model.** Questions come from the configured question bank; no AI question-generation service is connected.
 
-```text
-React frontend -> FastAPI JSON API -> GET /api/v1/health
-```
-
-The page shows the live response from the backend. The dashboard text is explicitly a **DEVELOPMENT PLACEHOLDER**; it does not represent real learner data or implemented AI features.
+The health endpoint remains available at `/api/v1/health`.
 
 ## Database design
 
-Phase 4 adds a reviewed, local Supabase PostgreSQL migration. It defines one relational model for all exams and includes constraints, indexes, and Row Level Security policies. It has **not** been applied to a Supabase project because no remote project or credentials have been configured.
+The repository includes a reviewed Supabase PostgreSQL migration with the relational model, constraints, indexes, and Row Level Security policies. This repository does not apply migrations automatically; check the target Supabase project before deploying schema changes.
 
 Read the [database design](docs/architecture/database-design.md) and [database/RLS decision](docs/decisions/0001-supabase-postgresql-and-rls.md) before applying the migration.
 
-The migration has no seed records. In particular, it contains no claimed official syllabus, questions, student records, performance statistics, API keys, or AI output.
+The migration contains no seed records. In particular, it contains no claimed official syllabus, questions, student records, performance statistics, API keys, or AI output. Applying it to a remote database is a separate deployment action.
 
 ## Technology stack
 
 - Frontend: React, JavaScript, HTML, CSS, Vite
 - Backend: Python and FastAPI
-- Planned data platform: Supabase PostgreSQL, Auth, and Storage
-- Planned AI: a provider-independent backend service adapter
+- Data and authentication: Supabase PostgreSQL and Supabase Auth
+- AI Tutor providers: Groq (Qwen), OpenAI, Gemini, or Mistral, configured on the backend
 
 ## Project structure
 
@@ -37,11 +37,10 @@ Qgenai/
 │   ├── src/api/                      # Calls to the backend API
 │   └── src/components/               # Reusable interface states/components
 ├── backend/                          # FastAPI application
-│   └── app/api/v1/health.py          # Current health-check route
+│   └── app/api/v1/                   # Health and practice routes
 ├── supabase/migrations/              # Reviewed local database migrations
 ├── docs/architecture/                # Architecture documentation
 ├── docs/decisions/                   # Recorded technical decisions
-├── evaluation/                       # Future AI evaluation materials
 └── README.md
 ```
 
@@ -50,11 +49,13 @@ Qgenai/
 Open a terminal in the `backend` folder and run:
 
 ```powershell
+python -m venv .venv
 .\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
-`Activate.ps1` selects the project’s private Python environment. `uvicorn` starts FastAPI locally. The API should be available at `http://127.0.0.1:8000`, and `http://127.0.0.1:8000/api/v1/health` should return JSON.
+`Activate.ps1` selects the project’s private Python environment. The API should be available at `http://127.0.0.1:8000`, and `http://127.0.0.1:8000/api/v1/health` should return JSON.
 
 If PowerShell prevents script activation, use this command instead:
 
@@ -70,28 +71,22 @@ Open a second terminal in the `frontend` folder and run:
 npm run dev
 ```
 
-Vite prints a local browser address, normally `http://localhost:5173`. Open that address while the backend is running. The Backend connection card should show the real API response.
+Vite prints a local browser address, normally `http://localhost:5173`. Open that address while the backend is running.
 
 ## Environment variables
 
-- `frontend/.env.example` contains `VITE_API_BASE_URL`. Variables beginning with `VITE_` are visible to the browser, so they must never contain secrets.
-- `backend/.env.example` contains safe local settings and commented examples of future secret names.
-- Copy either example to `.env` only when local values need changing. `.env` files are ignored by Git.
-- Future Supabase service-role and AI-provider keys belong only in the backend environment, never in React source or `VITE_` variables.
+- The frontend reads `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and optionally `VITE_API_BASE_URL` from `frontend/.env`. The API URL defaults to `http://127.0.0.1:8000`.
+- The backend reads `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` from `backend/.env`; it also supports `APP_NAME`, `APP_VERSION`, `ENVIRONMENT`, and `BACKEND_CORS_ORIGINS`.
+- For the free Groq option, set `TUTOR_PROVIDER=groq`, `GROQ_API_KEY`, and `GROQ_MODEL=qwen/qwen3.8-27b` in `backend/.env`. Groq currently labels this Qwen model as Preview, and free-tier rate limits apply. See [Groq rate limits](https://console.groq.com/docs/rate-limits).
+- OpenAI, Gemini, and Mistral remain available by setting `TUTOR_PROVIDER` and their corresponding `*_API_KEY` and `*_MODEL` variables in `backend/.env`. Keep provider keys in the backend environment, never in `frontend/.env` or React code.
+- `.env` files are ignored by Git. `VITE_` variables are visible in the browser bundle and must contain only public configuration. Never put a service-role key in frontend configuration.
 
 ## Current limitations
 
-Not implemented yet: authentication, Supabase project connection, database deployment, exam configuration data, question generation, practice sessions, analytics, recommendations, PDF processing, RAG, embeddings, difficulty analysis, and deployment.
+Not implemented: AI question generation, PDF processing, RAG, embeddings, and deployment automation. The app depends on an already configured Supabase project and question bank for sign-in and practice.
 
 ## Project status
 
-- Current phase: Phase 4 - Database Design and Multi-Exam Data Model
-- Current capability: full-stack health check plus an unapplied local database design
-- Next planned phase: authentication and user management, after approval
-
-## Future phases
-
-1. Authentication and user management
-2. Verified multi-exam configuration data
-3. Basic question generation and practice
-4. Analytics, RAG, evaluation, and advanced features in incremental stages
+- Current scope: JEE, NEET, and GATE MCQ practice at Easy, Medium, and Hard difficulty
+- Current capability: Supabase authentication, question-bank practice, saved attempts, and user-scoped analytics
+- AI question generation: not implemented

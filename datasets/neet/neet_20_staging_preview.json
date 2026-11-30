@@ -1,0 +1,825 @@
+[
+  {
+    "source_question_id": "NEET_2024_103",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Biomolecules",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Inhibition of Succinic dehydrogenase enzyme by malonate is a classical example of:",
+    "source_statements": [],
+    "database_question_text_candidate": "Inhibition of Succinic dehydrogenase enzyme by malonate is a classical example of:",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Competitive inhibition"
+      },
+      {
+        "option_order": 2,
+        "option_text": "Enzyme activation"
+      },
+      {
+        "option_order": 3,
+        "option_text": "Cofactor inhibition"
+      },
+      {
+        "option_order": 4,
+        "option_text": "Feedback inhibition"
+      }
+    ],
+    "correct_answer_order": 1,
+    "explanation": "Malonate is a structural analogue of the substrate succinate. It competes with succinate for the active site of the enzyme succinic dehydrogenase, which is the definition of competitive inhibition.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_056",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Biomolecules",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Given below are two statements: Statement I: Low temperature preserves the enzyme in a temporarily inactive state whereas high temperature destroys enzymatic activity because proteins are denatured by heat. Statement II: When the inhibitor closely resembles the substrate in its molecular structure and inhibits the activity of the enzyme, it is known as competitive inhibitor.",
+    "source_statements": [],
+    "database_question_text_candidate": "Given below are two statements: Statement I: Low temperature preserves the enzyme in a temporarily inactive state whereas high temperature destroys enzymatic activity because proteins are denatured by heat. Statement II: When the inhibitor closely resembles the substrate in its molecular structure and inhibits the activity of the enzyme, it is known as competitive inhibitor.",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Statement I is false but statement II is true."
+      },
+      {
+        "option_order": 2,
+        "option_text": "Both Statement I and Statement II are true."
+      },
+      {
+        "option_order": 3,
+        "option_text": "Both Statement I and Statement II are false."
+      },
+      {
+        "option_order": 4,
+        "option_text": "Statement I is true but Statement II is false."
+      }
+    ],
+    "correct_answer_order": 2,
+    "explanation": "Both statements are correct definitions from enzyme kinetics. Low temperatures inactivate enzymes reversibly, while high temperatures cause irreversible denaturation (Statement I is true). Competitive inhibitors function by mimicking the substrate and binding to the active site (Statement II is true).",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_057",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Biomolecules",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Given below are two statements: Statement I: A protein is imagined as a line, the left end represented by first amino acid (C-terminal) and the right end represented by last amino acid (N-terminal). Statement II: Adult human haemoglobin, consists of 4 subunits (two subunits of α type and two subunits of β type.).",
+    "source_statements": [],
+    "database_question_text_candidate": "Given below are two statements: Statement I: A protein is imagined as a line, the left end represented by first amino acid (C-terminal) and the right end represented by last amino acid (N-terminal). Statement II: Adult human haemoglobin, consists of 4 subunits (two subunits of α type and two subunits of β type.).",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Statement I is false but Statement II is true."
+      },
+      {
+        "option_order": 2,
+        "option_text": "Both Statement I and Statement II are true."
+      },
+      {
+        "option_order": 3,
+        "option_text": "Both Statement I and Statement II are false."
+      },
+      {
+        "option_order": 4,
+        "option_text": "Statement I is true but Statement II is false."
+      }
+    ],
+    "correct_answer_order": 1,
+    "explanation": "Statement I is false; the first amino acid is the N-terminal and the last is the C-terminal. Statement II is true; adult hemoglobin (HbA) is a tetramer composed of two alpha and two beta globin chains.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2025_098",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Cell Structure",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "From the statements given below choose the correct option: A. The eukaryotic ribosomes are 80S and prokaryotic ribosomes are 70S. B. Each ribosome has two sub-units. C. The two sub-units of 80S ribosome are 60S and 40S while that of 70S are 50S and 30S.",
+    "source_statements": [
+      "D. The two sub-units of 80S ribosome are 60S and 20S and that of 70S are 50S and 20S.",
+      "E. The two sub-units of 80S are 60S and 30S and that of 70S are 50S and 30S"
+    ],
+    "database_question_text_candidate": "From the statements given below choose the correct option: A. The eukaryotic ribosomes are 80S and prokaryotic ribosomes are 70S. B. Each ribosome has two sub-units. C. The two sub-units of 80S ribosome are 60S and 40S while that of 70S are 50S and 30S.\n\nD. The two sub-units of 80S ribosome are 60S and 20S and that of 70S are 50S and 20S.\nE. The two sub-units of 80S are 60S and 30S and that of 70S are 50S and 30S",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "A, B, C are true"
+      },
+      {
+        "option_order": 2,
+        "option_text": "A, B, D are true"
+      },
+      {
+        "option_order": 3,
+        "option_text": "A, B, E are true"
+      },
+      {
+        "option_order": 4,
+        "option_text": "B, D, E are true"
+      }
+    ],
+    "correct_answer_order": 1,
+    "explanation": "Eukaryotic ribosomes are 80S and prokaryotic are 70S (A is true). Each ribosome has a large and small subunit (B is true). The subunits are 60S and 40S for 80S ribosomes, and 50S and 30S for 70S ribosomes. Svedberg units are not additive (C is true, D and E are false).",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE",
+      "SEPARATE_STATEMENTS_PRESERVED"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_054",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Cell Structure",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Which of the following are NOT considered as the part of endomembrane system?",
+    "source_statements": [
+      "A. Mitochondria",
+      "B. Endoplasmic Reticulum",
+      "C. Chloroplasts",
+      "D. Golgi complex",
+      "E. Peroxisomes"
+    ],
+    "database_question_text_candidate": "Which of the following are NOT considered as the part of endomembrane system?\n\nA. Mitochondria\nB. Endoplasmic Reticulum\nC. Chloroplasts\nD. Golgi complex\nE. Peroxisomes",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "A, D and E only"
+      },
+      {
+        "option_order": 2,
+        "option_text": "B and D only"
+      },
+      {
+        "option_order": 3,
+        "option_text": "A, C and E only"
+      },
+      {
+        "option_order": 4,
+        "option_text": "A and D only"
+      }
+    ],
+    "correct_answer_order": 3,
+    "explanation": "The endomembrane system includes the endoplasmic reticulum, Golgi complex, lysosomes, and vacuoles. Mitochondria, chloroplasts, and peroxisomes are not part of this system as their functions are not coordinated with it.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE",
+      "SEPARATE_STATEMENTS_PRESERVED"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_091",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Cell Structure",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Given below are two statements: Statement I: During G0 phase of cell cycle the cell is metabolically inactive. Statement II: The centrosome undergoes duplication during S phase of interphase.",
+    "source_statements": [],
+    "database_question_text_candidate": "Given below are two statements: Statement I: During G0 phase of cell cycle the cell is metabolically inactive. Statement II: The centrosome undergoes duplication during S phase of interphase.",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Statement I is incorrect but Statement II is correct"
+      },
+      {
+        "option_order": 2,
+        "option_text": "Both Statement I and Statement II are correct"
+      },
+      {
+        "option_order": 3,
+        "option_text": "Both Statement I and Statement II are incorrect."
+      },
+      {
+        "option_order": 4,
+        "option_text": "Statement I is correct but Statement II is incorrect."
+      }
+    ],
+    "correct_answer_order": 1,
+    "explanation": "Statement I is incorrect because cells in the G0 (quiescent) phase are metabolically active but have exited the cell cycle and do not proliferate. Statement II is correct; centrosome duplication occurs during the S phase in animal cells.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2025_099",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Ecology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Which one of the following is an example of ex-situ conservation?",
+    "source_statements": [],
+    "database_question_text_candidate": "Which one of the following is an example of ex-situ conservation?",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "National Park"
+      },
+      {
+        "option_order": 2,
+        "option_text": "Wildlife Sanctuary"
+      },
+      {
+        "option_order": 3,
+        "option_text": "Zoos and botanical gardens"
+      },
+      {
+        "option_order": 4,
+        "option_text": "Protected areas."
+      }
+    ],
+    "correct_answer_order": 3,
+    "explanation": "Ex-situ conservation involves protecting species outside their natural habitats. Zoos and botanical gardens are prime examples. National parks and wildlife sanctuaries are examples of in-situ conservation.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2024_109",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Ecology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Tropical regions show greatest level of species richness because:",
+    "source_statements": [
+      "A. Tropical latitudes have remained relatively undisturbed for millions of years...",
+      "B. Tropical environments are more seasonal",
+      "C. More solar energy is available in tropics.",
+      "D. Constant environments promote niche specialization",
+      "E. Tropical environments are constant and predictable."
+    ],
+    "database_question_text_candidate": "Tropical regions show greatest level of species richness because:\n\nA. Tropical latitudes have remained relatively undisturbed for millions of years...\nB. Tropical environments are more seasonal\nC. More solar energy is available in tropics.\nD. Constant environments promote niche specialization\nE. Tropical environments are constant and predictable.",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "A, B and E only"
+      },
+      {
+        "option_order": 2,
+        "option_text": "A, B and D only"
+      },
+      {
+        "option_order": 3,
+        "option_text": "A, C, D and E only"
+      },
+      {
+        "option_order": 4,
+        "option_text": "A, B, C and D only"
+      }
+    ],
+    "correct_answer_order": 3,
+    "explanation": "Tropical regions have high biodiversity due to long evolutionary stability (A), high solar energy and productivity (C), and a constant, less seasonal environment that promotes niche specialization (D, E). Tropical environments are less, not more, seasonal (B is incorrect).",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE",
+      "SEPARATE_STATEMENTS_PRESERVED"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2024_114",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Ecology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "The equation of Verhulst-Pearl logistic growth is dN/dt = rN((K-N)/K). From this equation, K indicates:",
+    "source_statements": [],
+    "database_question_text_candidate": "The equation of Verhulst-Pearl logistic growth is dN/dt = rN((K-N)/K). From this equation, K indicates:",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Carrying capacity"
+      },
+      {
+        "option_order": 2,
+        "option_text": "Population density"
+      },
+      {
+        "option_order": 3,
+        "option_text": "Intrinsic rate of natural increase"
+      },
+      {
+        "option_order": 4,
+        "option_text": "Biotic potential"
+      }
+    ],
+    "correct_answer_order": 1,
+    "explanation": "In the logistic growth equation, K represents the carrying capacity of the environment, which is the maximum population size that can be sustained by the available resources.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2024_118",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Genetics",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "In a plant, black seed color (BB/Bb) is dominant over white seed color (bb). In order to find out the genotype of the black seed plant, with which of the following genotype will you cross it?",
+    "source_statements": [],
+    "database_question_text_candidate": "In a plant, black seed color (BB/Bb) is dominant over white seed color (bb). In order to find out the genotype of the black seed plant, with which of the following genotype will you cross it?",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Bb"
+      },
+      {
+        "option_order": 2,
+        "option_text": "BB/Bb"
+      },
+      {
+        "option_order": 3,
+        "option_text": "BB"
+      },
+      {
+        "option_order": 4,
+        "option_text": "bb"
+      }
+    ],
+    "correct_answer_order": 4,
+    "explanation": "This describes a test cross, where an individual with a dominant phenotype (unknown genotype) is crossed with a homozygous recessive individual (bb) to determine its genotype.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2024_119",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Genetics",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "A pink flowered Snapdragon plant was crossed with a red flowered Snapdragon plant. What type of phenotype/s is/are expected in the progeny?",
+    "source_statements": [],
+    "database_question_text_candidate": "A pink flowered Snapdragon plant was crossed with a red flowered Snapdragon plant. What type of phenotype/s is/are expected in the progeny?",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Only pink flowered plants"
+      },
+      {
+        "option_order": 2,
+        "option_text": "Red, Pink as well as white flowered plants"
+      },
+      {
+        "option_order": 3,
+        "option_text": "Only red flowered plants"
+      },
+      {
+        "option_order": 4,
+        "option_text": "Red flowered as well as pink flowered plants"
+      }
+    ],
+    "correct_answer_order": 4,
+    "explanation": "This is a case of incomplete dominance. A pink flower is heterozygous (Rr) and a red flower is homozygous dominant (RR). The cross Rr x RR yields offspring with genotypes RR (red) and Rr (pink) in a 1:1 ratio.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_045",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Genetics",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Which of the following statements are correct about Klinefelter's Syndrome?",
+    "source_statements": [
+      "A. This disorder was first described by Langdon Down (1866).",
+      "B. Such an individual has overall masculine development. However, the feminine development is also expressed.",
+      "C. The affected individual is short stature.",
+      "D. Physical, psychomotor and mental development is retarded.",
+      "E. Such individuals are sterile."
+    ],
+    "database_question_text_candidate": "Which of the following statements are correct about Klinefelter's Syndrome?\n\nA. This disorder was first described by Langdon Down (1866).\nB. Such an individual has overall masculine development. However, the feminine development is also expressed.\nC. The affected individual is short stature.\nD. Physical, psychomotor and mental development is retarded.\nE. Such individuals are sterile.",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "A and E only"
+      },
+      {
+        "option_order": 2,
+        "option_text": "A and B only"
+      },
+      {
+        "option_order": 3,
+        "option_text": "C and D only"
+      },
+      {
+        "option_order": 4,
+        "option_text": "B and E only"
+      }
+    ],
+    "correct_answer_order": 4,
+    "explanation": "Klinefelter's Syndrome (47, XXY) individuals are males with overall masculine development but also show feminine characters like gynaecomastia (B is correct). They are sterile (E is correct). Langdon Down described Down's Syndrome (A is incorrect). Short stature and retarded development are features of Turner's or Down's syndrome (C and D are incorrect).",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE",
+      "SEPARATE_STATEMENTS_PRESERVED"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2025_101",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Human Physiology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Match List-I with List-II.",
+    "source_statements": [
+      {
+        "List-I": "A. Emphysema",
+        "List-II": "I. Rapid spasms in muscle..."
+      },
+      {
+        "List-I": "B. Angina Pectoris",
+        "List-II": "II. Damaged alveolar walls..."
+      },
+      {
+        "List-I": "C. Glomerulonephritis",
+        "List-II": "III. Acute chest pain..."
+      },
+      {
+        "List-I": "D. Tetany",
+        "List-II": "IV. Inflammation of glomeruli..."
+      }
+    ],
+    "database_question_text_candidate": "Match List-I with List-II.\n\n{\"List-I\": \"A. Emphysema\", \"List-II\": \"I. Rapid spasms in muscle...\"}\n{\"List-I\": \"B. Angina Pectoris\", \"List-II\": \"II. Damaged alveolar walls...\"}\n{\"List-I\": \"C. Glomerulonephritis\", \"List-II\": \"III. Acute chest pain...\"}\n{\"List-I\": \"D. Tetany\", \"List-II\": \"IV. Inflammation of glomeruli...\"}",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "A-III, B-I, C-IV, D-II"
+      },
+      {
+        "option_order": 2,
+        "option_text": "A-III, B-I, C-II, D-IV"
+      },
+      {
+        "option_order": 3,
+        "option_text": "A-II, B-IV, C-III, D-I"
+      },
+      {
+        "option_order": 4,
+        "option_text": "A-II, B-III, C-IV, D-I"
+      }
+    ],
+    "correct_answer_order": 4,
+    "explanation": "A-Emphysema is characterized by damaged alveolar walls. B-Angina pectoris is acute chest pain from insufficient oxygen to the heart muscle. C-Glomerulonephritis is the inflammation of the glomeruli of the kidney. D-Tetany involves rapid muscle spasms due to low calcium.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE",
+      "SEPARATE_STATEMENTS_PRESERVED"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2025_112",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Human Physiology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Cardiac activities of the heart are regulated by: A. Nodal tissue B. A special neural centre in the medulla oblongata C. Adrenal medullary hormones D. Adrenal cortical hormones",
+    "source_statements": [],
+    "database_question_text_candidate": "Cardiac activities of the heart are regulated by: A. Nodal tissue B. A special neural centre in the medulla oblongata C. Adrenal medullary hormones D. Adrenal cortical hormones",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "A, B and C Only."
+      },
+      {
+        "option_order": 2,
+        "option_text": "A, B, C and D"
+      },
+      {
+        "option_order": 3,
+        "option_text": "A, C and D Only"
+      },
+      {
+        "option_order": 4,
+        "option_text": "A, B and D Only"
+      }
+    ],
+    "correct_answer_order": 1,
+    "explanation": "The heart's activity is intrinsically regulated by nodal tissue (A), extrinsically modulated by the neural center in the medulla oblongata (B), and also influenced by adrenal medullary hormones like adrenaline (C). Adrenal cortical hormones are not directly involved in regulating cardiac activity.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_062",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Human Physiology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Given below are statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A: Nephrons are of two types: Cortical & Juxta medullary, based on their relative position in cortex and medulla. Reason R: Juxta medullary nephrons have short loop of Henle whereas, cortical nephrons have longer loop of Henle.",
+    "source_statements": [],
+    "database_question_text_candidate": "Given below are statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A: Nephrons are of two types: Cortical & Juxta medullary, based on their relative position in cortex and medulla. Reason R: Juxta medullary nephrons have short loop of Henle whereas, cortical nephrons have longer loop of Henle.",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "A is false but R is true."
+      },
+      {
+        "option_order": 2,
+        "option_text": "Both A and R are true and R is the correct explanation of A."
+      },
+      {
+        "option_order": 3,
+        "option_text": "Both A and R are true but R is NOT the correct explanation of A."
+      },
+      {
+        "option_order": 4,
+        "option_text": "A is true but R is false."
+      }
+    ],
+    "correct_answer_order": 4,
+    "explanation": "Assertion A is true; nephrons are classified as cortical and juxtamedullary. Reason R is false; it's the opposite. Juxtamedullary nephrons have long loops of Henle that extend deep into the medulla, while cortical nephrons have short loops.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_095",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Human Physiology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Which of the following statements are correct regarding skeletal muscle? A. Muscle bundles are held together by collagenous connective tissue layer called fascicle. B. Sarcoplasmic reticulum of muscle fibre is a store house of calcium ions. C. Striated appearance of skeletal muscle fibre is due to distribution pattern of actin and myosin proteins. D. M line is considered as functional unit of contraction called sarcomere.",
+    "source_statements": [],
+    "database_question_text_candidate": "Which of the following statements are correct regarding skeletal muscle? A. Muscle bundles are held together by collagenous connective tissue layer called fascicle. B. Sarcoplasmic reticulum of muscle fibre is a store house of calcium ions. C. Striated appearance of skeletal muscle fibre is due to distribution pattern of actin and myosin proteins. D. M line is considered as functional unit of contraction called sarcomere.",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "C and D only"
+      },
+      {
+        "option_order": 2,
+        "option_text": "A, B and C only"
+      },
+      {
+        "option_order": 3,
+        "option_text": "B and C only"
+      },
+      {
+        "option_order": 4,
+        "option_text": "A, C and D only"
+      }
+    ],
+    "correct_answer_order": 3,
+    "explanation": "A muscle bundle itself is called a fascicle (A is incorrect). The sarcoplasmic reticulum stores calcium ions (B is correct). The striated pattern is due to the regular arrangement of actin and myosin filaments (C is correct). The sarcomere (region between two Z-lines) is the functional unit of contraction, not the M-line (D is incorrect).",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2024_127",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Plant Physiology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Auxin is used by gardeners to prepare weed free lawns. But no damage is caused to grass as auxin:",
+    "source_statements": [],
+    "database_question_text_candidate": "Auxin is used by gardeners to prepare weed free lawns. But no damage is caused to grass as auxin:",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "does not affect mature monocotyledonous plants."
+      },
+      {
+        "option_order": 2,
+        "option_text": "can help in cell division in grasses, to produce growth."
+      },
+      {
+        "option_order": 3,
+        "option_text": "promotes apical dominance."
+      },
+      {
+        "option_order": 4,
+        "option_text": "promotes abscission of mature leaves only."
+      }
+    ],
+    "correct_answer_order": 1,
+    "explanation": "Synthetic auxins like 2,4-D are widely used as herbicides to kill dicotyledonous weeds but do not affect mature monocotyledonous plants like grasses, making them effective for maintaining weed-free lawns.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_012",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Plant Physiology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Given below are two statements : Statement I: The forces generated by transpiration can lift a xylem-sized column of water over 130 meters height. Statement II: Transpiration cools leaf surfaces sometimes 10 to 15 degrees, by evaporative cooling. In the light of the above statements, choose the most appropriate answer from the options given below:",
+    "source_statements": [],
+    "database_question_text_candidate": "Given below are two statements : Statement I: The forces generated by transpiration can lift a xylem-sized column of water over 130 meters height. Statement II: Transpiration cools leaf surfaces sometimes 10 to 15 degrees, by evaporative cooling. In the light of the above statements, choose the most appropriate answer from the options given below:",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Statement I is incorrect but Statement II is correct."
+      },
+      {
+        "option_order": 2,
+        "option_text": "Both Statement I and Statement II are correct."
+      },
+      {
+        "option_order": 3,
+        "option_text": "Both Statement I and Statement II are incorrect."
+      },
+      {
+        "option_order": 4,
+        "option_text": "Statement I is correct but Statement II is incorrect."
+      }
+    ],
+    "correct_answer_order": 2,
+    "explanation": "Statement I is correct; the transpiration pull is a powerful force capable of lifting water to great heights in tall trees. Statement II is also correct; evaporative cooling is a significant secondary function of transpiration.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_013",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Plant Physiology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Which micronutrient is required for splitting of water molecule during photosynthesis?",
+    "source_statements": [],
+    "database_question_text_candidate": "Which micronutrient is required for splitting of water molecule during photosynthesis?",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "copper"
+      },
+      {
+        "option_order": 2,
+        "option_text": "manganese"
+      },
+      {
+        "option_order": 3,
+        "option_text": "molybdenum"
+      },
+      {
+        "option_order": 4,
+        "option_text": "magnesium"
+      }
+    ],
+    "correct_answer_order": 2,
+    "explanation": "The photolysis (splitting) of water during the light-dependent reactions of photosynthesis requires the presence of manganese (Mn) ions as a crucial cofactor.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  },
+  {
+    "source_question_id": "NEET_2023_017",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Plant Physiology",
+    "difficulty": null,
+    "difficulty_source": "not_present_in_source",
+    "question_type": "MCQ",
+    "question_type_basis": "one source answer key maps to one of four options",
+    "source_question_text": "Spraying of which of the following phytohormone on juvenile conifers helps in hastening the maturity period, that leads to early seed production?",
+    "source_statements": [],
+    "database_question_text_candidate": "Spraying of which of the following phytohormone on juvenile conifers helps in hastening the maturity period, that leads to early seed production?",
+    "options": [
+      {
+        "option_order": 1,
+        "option_text": "Abscisic Acid"
+      },
+      {
+        "option_order": 2,
+        "option_text": "Indole-3-butyric Acid"
+      },
+      {
+        "option_order": 3,
+        "option_text": "Gibberellic Acid"
+      },
+      {
+        "option_order": 4,
+        "option_text": "Zeatin"
+      }
+    ],
+    "correct_answer_order": 3,
+    "explanation": "Gibberellic acid (GA) is known to speed up the developmental process in juvenile conifers, hastening the onset of reproductive maturity and leading to early seed production.",
+    "question_status": "draft",
+    "active": false,
+    "review_status": "PENDING_REVIEW",
+    "review_flags": [
+      "DIFFICULTY_MISSING_IN_SOURCE"
+    ]
+  }
+]

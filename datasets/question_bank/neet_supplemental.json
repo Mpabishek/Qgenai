@@ -1,0 +1,6773 @@
+{
+  "dataset_name": "QGenAI NEET 2026 supplemental MCQ set",
+  "syllabus_sources": [
+    "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/"
+  ],
+  "records": [
+    {
+      "source_question_id": "QGENAI_NEET_001",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Biomolecules",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Proteins are polymers of which monomers?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Fatty acids",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Amino acids",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Nucleotides",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Monosaccharides",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Amino acids join by peptide bonds to form proteins."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_002",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Cell Structure",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which organelle modifies and packages secretory proteins?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Centriole",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Nucleolus",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Golgi apparatus",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Lysosome",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The Golgi modifies, sorts and packages proteins."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_003",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Green plants occupy which trophic level?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Second",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Third",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Fourth",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "First",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Producers form the first trophic level."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_004",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "What is the homozygous recessive genotype for A/a?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "aa (homozygous recessive)",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "AA (homozygous dominant)",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Aa (heterozygous)",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "single A allele",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Homozygous recessive means two recessive alleles."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_005",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Most oxygen in human blood is carried bound to?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Insulin",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Haemoglobin",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Albumin",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Fibrinogen",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Haemoglobin in erythrocytes binds oxygen reversibly."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_006",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which tissue conducts water from roots toward leaves?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Cork",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Epidermis",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Xylem",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Phloem",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Xylem conducts water and minerals toward shoots."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_007",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Biomolecules",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "What is the main storage polysaccharide in plants?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Glycogen",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Cellulose",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Chitin",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Starch",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Plants store glucose mainly as starch."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_008",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Cell Structure",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Ribosomes are the site of which process?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Protein synthesis",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Lipid storage",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Cell digestion",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Photosynthesis",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Ribosomes translate mRNA into polypeptides."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_009",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which interaction benefits both participating species?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Amensalism",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Mutualism",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Parasitism",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Predation",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Mutualism gives both species a net benefit."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_010",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "During which cell-cycle phase is DNA replicated?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "G2 phase",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "M phase",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "S phase",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "G1 phase",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "DNA synthesis occurs during S phase of interphase."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_011",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which hormone generally lowers blood glucose?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Glucagon",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Adrenaline",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Cortisol",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Insulin",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Insulin promotes glucose uptake and glycogen formation."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_012",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "What is the primary reaction-centre pigment in green plants?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Chlorophyll a",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Chlorophyll b",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Xanthophyll",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Anthocyanin",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Chlorophyll a is the primary pigment in oxygenic photosynthesis."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_013",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Biomolecules",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Triglycerides belong to which biomolecule class?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Polysaccharides",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Lipids",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Proteins",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Nucleic acids",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Triglycerides contain glycerol esterified to fatty acids."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_014",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Cell Structure",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "What selectively permeable boundary encloses a cell?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Centrosome",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Ribosome",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Plasma membrane",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Nucleolus",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The plasma membrane regulates exchange with the environment."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_015",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The number of individuals of one species in an area is its?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Species richness",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Biotic potential",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Trophic efficiency",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Population size",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Population size counts individuals of one species in a defined area."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_016",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which molecule stores hereditary information in most organisms?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "DNA",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Cellulose",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Glycogen",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Triglyceride",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "DNA is the hereditary material in most cellular organisms."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_017",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Where does most digested nutrient absorption occur?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Large intestine",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Small intestine",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Oesophagus",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Stomach",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The small intestine has extensive absorptive surface area."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_018",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which gas enters leaves for photosynthetic carbon fixation?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Nitrogen",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Hydrogen",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Carbon dioxide",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Oxygen",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "CO2 diffuses through stomata and supplies carbon for synthesis."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_019",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Biomolecules",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Heating disrupts an enzyme’s tertiary structure. What likely follows?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Change in amino-acid sequence",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Conversion into DNA",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Formation of peptide bonds",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Loss of catalytic shape",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Heat can denature an enzyme and alter its active site."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_020",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Cell Structure",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Why does a cell shrink in a hypertonic solution?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Water moves out by osmosis",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Solute moves out by osmosis",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Water is pumped in",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "The cell makes salt",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Lower external water potential causes net water loss."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_021",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Producers store 8,000 kJ; 10% reaches herbivores. How much?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8,000 kJ",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "800 kJ",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "80 kJ",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4,000 kJ",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Ten percent of 8,000 kJ is 800 kJ."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_022",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Aa test-crossed with aa gives half recessive offspring. Tested genotype?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "aa (homozygous recessive)",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Aaaa (four-allele genotype)",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Aa (heterozygous)",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "AA (homozygous dominant)",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Aa × aa yields equal Aa and aa offspring."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_023",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Why does oxygen unload more readily in acidic active tissues?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Low pH raises affinity",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Haemoglobin disappears",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "CO2 becomes glucose",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Low pH lowers haemoglobin oxygen affinity",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The Bohr effect shifts the dissociation curve right and promotes oxygen release."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_024",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A bark ring removes phloem but leaves xylem. What occurs?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Sugars accumulate above the ring",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Water transport stops immediately",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Roots receive more sugars",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Xylem carries sucrose",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Interrupting phloem blocks sugar translocation past the ring."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_025",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Cell Structure",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Golgi inhibition most directly impairs which process?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Nucleolar transcription",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Sorting secretory proteins",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Cytosolic glycolysis",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "DNA replication",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Golgi cisternae modify, sort and package proteins."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_026",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Coding strand 5′-ATG GAA TAA-3′. What is the mRNA?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3′-AUG GAA UAA-5′",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5′-ATG GAA TAA-3′",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "5′-AUG GAA UAA-3′",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "5′-UAC CUU AUU-3′",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "mRNA matches the coding strand except uracil replaces thymine."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_027",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Heart rate 75/min; stroke volume 60 mL. Cardiac output?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.45 L/min",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "45 L/min",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8 L/min",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4.5 L/min",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "75 × 60 = 4,500 mL/min = 4.5 L/min."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_028",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Opening stomata most directly permits which gas exchange?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "CO2 enters the leaf",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Sucrose enters xylem",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Nitrogen enters chloroplasts",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "O2 is fixed into glucose",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Open stomata permit CO2 diffusion into leaf tissues."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_029",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Births 50 and immigration 5; deaths 30 and emigration 10. Net change?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Increase by 25",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Increase by 15",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Increase by 5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Decrease by 15",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Net change = 50 + 5 − 30 − 10 = 15."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_030",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Biomolecules",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A competitive inhibitor competes with substrate at the enzyme’s?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Product-binding site only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "DNA promoter",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Active site",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Allosteric site only",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Competitive inhibitors occupy the substrate-binding active site."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_031",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A population follows dN/dt=rN(1−N/K). When N=500 and K=1000, measured growth is 100 fish/month. What is r?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.2 month−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.5 month−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.8 month−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.4 month−1",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "100=r×500×(1−0.5)=250r, so r=0.4 month−1."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_032",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A testcross gives 80 recombinant offspring out of 1000. If reciprocal recombinant classes are equal, which result follows?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "40 in each class; 8 cM",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "80 in each class; 8 cM",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "40 in each class; 4 cM",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "80 in each class; 16 cM",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "80/1000=8% total recombination, about 8 cM; half of 80 recombinants gives 40 in each class."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_033",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A patient’s afferent arteriole constricts while other filtration forces stay similar. What happens first to GFR?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Reverse",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Decrease",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Increase",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Stay fixed",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Constriction reduces blood flow and glomerular capillary hydrostatic pressure, lowering net filtration pressure and GFR."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_034",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A plant maintains carbon fixation in hot conditions by concentrating CO2 around Rubisco. Which cell pairing supports this C4 pathway?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Root hair and cortex",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Xylem and phloem",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Mesophyll and bundle-sheath cells",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Guard and epidermal cells",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Mesophyll cells initially fix CO2 into C4 acids; bundle-sheath cells release concentrated CO2 for the Calvin cycle."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_035",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Biomolecules",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An inhibitor raises the substrate concentration needed for half-maximal rate, but saturating substrate restores the original Vmax. Which mechanism fits?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "It destroys all enzyme",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "It binds only product",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "It increases enzyme quantity",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Substrate can outcompete inhibitor",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Competitive inhibition can be overcome by substrate at the active site, increasing apparent Km while leaving Vmax unchanged."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_036",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Cell Structure",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Isolated mitochondria have an intact electron transport chain but blocked proton passage through ATP synthase. Which output falls directly?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Chemiosmotic ATP synthesis",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Cytosolic glycolysis",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "DNA transcription",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Ribosome assembly",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "ATP synthase uses proton flow down the gradient to phosphorylate ADP; blocking the channel lowers oxidative ATP production."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_037",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A reserve census records 60 births, 25 deaths, 8 arrivals and 13 departures over a season. How does abundance change?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Increase by 48",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Increase by 30",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Increase by 4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Decrease by 30",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Net change=60−25+8−13=30, so the population increases by 30."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_038",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A testcross yields 180 recombinant offspring among 1000; the two reciprocal classes are equally frequent. Fraction in each class?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "36%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4.5%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "9%",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "18%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Total recombination is 18%; equal reciprocal classes each account for 9%."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_039",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "During exercise, active muscle extracts more oxygen. Which cardiovascular response helps preserve its oxygen supply?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Lower output and vasoconstriction",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Reduced ventilation",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Closure of pulmonary capillaries",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Higher cardiac output and local vasodilation",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Higher cardiac output increases total flow, while local vasodilation directs a greater share to active muscle."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_040",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A C3 plant closes stomata during drought; leaf CO2 falls while light remains available. Why can photorespiration rise?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Stomatal closure lowers internal CO2",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Rubisco becomes nitrogenase",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Chlorophyll stops absorbing light",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Calvin cycle moves to roots",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Lower internal CO2 increases Rubisco oxygenation relative to carboxylation, increasing photorespiration."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_041",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Biomolecules",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A double-stranded DNA sample is 26% A. Using base-pair equivalence, what fraction is G?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "74%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "24%",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "26%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "48%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "T also equals 26%; G+C therefore equals 48%, and G=C gives 24% guanine."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_042",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Cell Structure",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A nuclear gene still makes a respiratory protein, but a mutation deletes its mitochondrial targeting sequence. Where is the protein likely found?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Inner membrane",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Intermembrane space",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Cytosol",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Mitochondrial matrix",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Without its import signal the nuclear-encoded protein is not efficiently translocated into mitochondria and tends to remain cytosolic."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_043",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A persistent pesticide is measured at increasing concentrations from plankton to small fish to predatory fish. Which group is expected highest?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Producers",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Primary consumers only",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "All levels equally",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Top consumers",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Persistent compounds biomagnify across trophic transfers, so top consumers generally accumulate the greatest concentration."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_044",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An affected father has an X-linked dominant allele and an unaffected mother. Which children inherit his allele?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "X-linked dominant",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Y-linked",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Autosomal recessive",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Mitochondrial",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Every daughter receives his X chromosome; every son receives his Y, so all daughters and no sons inherit the paternal allele."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_045",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A dehydrated person has elevated plasma osmolarity. Which hormonal response helps reduce further water loss?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Filtration to cease",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "More ADH and water reabsorption",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Less ADH and dilute urine",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Immediate aquaporin loss",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Osmoreceptors promote ADH release; ADH increases collecting-duct water permeability and reabsorption."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_046",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A short-day plant receives a red-light pulse during its otherwise uninterrupted long night and fails to flower. Which photoreceptor mediates this response?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Carotene",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Anthocyanin",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Phytochrome",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Chlorophyll b",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Phytochrome detects red/far-red light; a night break alters the photoperiodic signal."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_047",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Biomolecules",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An enzyme from an acid-loving microbe retains activity in a low-pH culture but loses it near neutral pH. What property best explains this?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Lack ionizable residues",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Contain no peptide bonds",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Be a polysaccharide",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Maintain functional folding at low pH",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Its protein structure and catalytic residue environment are adapted to remain functional under acidic conditions."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_048",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Cell Structure",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A gland cell exports large quantities of peptide hormone. Which organelle pair is expected to be especially developed?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Protein secretion",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Starch storage",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Photosynthesis",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Binary fission",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Rough ER synthesizes secreted proteins, and Golgi modifies and packages them for export."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_049",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A respiratory infection spreads faster in a crowded dormitory than in a sparsely occupied one. Which transmission property explains the trend?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Has no possible effect",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Raises contact-driven transmission",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Stops transmission",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Reduces encounters",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "For density-dependent transmission, increased host contact rates raise the chance of pathogen transfer."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_050",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A coding DNA substitution changes GAA to GAG, but both codons specify glutamate. How should the mutation be classified?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Frameshift",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Missense",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Synonymous",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Nonsense",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The amino acid is unchanged because of code degeneracy; this is a synonymous substitution."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_051",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "At a tissue PO2, haemoglobin releases more oxygen after blood pH falls. What happened to its dissociation curve?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Binds more oxygen",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Cannot carry CO2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Is fully saturated",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Releases more oxygen",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Lower pH shifts the curve right, reducing affinity and increasing oxygen unloading at that PO2."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_052",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Plant Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A plant cell has Ψs=−0.6 MPa and Ψp=+0.2 MPa. What is total water potential?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "−0.4 MPa",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "−0.8 MPa",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "+0.8 MPa",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "+0.4 MPa",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Water potential is the sum Ψs+Ψp=−0.6+0.2=−0.4 MPa."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_053",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Ecology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Researchers mark 30 animals, then later capture 40 and find 6 marked. Lincoln–Petersen population estimate?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "240",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "200",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "80",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "120",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "N≈(marked initially×second sample)/recaptured=30×40/6=200 animals."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_054",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Genetics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "In a large random-mating population, 16% show a recessive phenotype. Under Hardy–Weinberg assumptions, heterozygote frequency?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.40",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.36",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.48",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.16",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "q²=0.16 gives q=0.4 and p=0.6; 2pq=2×0.6×0.4=0.48."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_055",
+      "exam_code": "NEET",
+      "subject_name": "Biology",
+      "topic_name": "Human Physiology",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "After rapid breathing, a person has reduced arterial CO2. What immediate direction does blood pH shift?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Higher CO2 and lower pH",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Higher bicarbonate immediately",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "No pH change",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Lower CO2 and higher blood pH",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Lower CO2 reduces carbonic acid and H+ concentration, causing an acute rise in pH."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_056",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The number of moles in 18 g of water (M=18 g mol−1) is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1 mol",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.5 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "18 mol",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Moles = mass divided by molar mass = 18/18 = 1."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_057",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "How many molecules are in 0.5 mol of a substance?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.5",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3.01×10²³",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "6.02×10²³",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1.20×10²⁴",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Number = 0.5 times Avogadro constant."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_058",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A solution has 2 mol solute in 1 L solution. Its molarity is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1 M",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3 M",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2 M",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.5 M",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Molarity is moles per litre of solution."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_059",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The empirical formula of a compound with C:H atomic ratio 1:2 is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "C₂H₄",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "CH",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "CH₄",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "CH₂",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The simplest whole-number atom ratio is 1:2."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_060",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "How many electrons can the n=2 shell hold at maximum?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "8",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "18",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "32",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Shell capacity is 2n², giving 2(2²)=8."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_061",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which sub-shell has l=1?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "f",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "p",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "s",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "d",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Azimuthal quantum number l=1 denotes a p subshell."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_062",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The maximum number of electrons in a p subshell is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "14",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Three p orbitals each hold two electrons."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_063",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which particle has approximately one atomic mass unit and positive charge?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Electron",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Neutron",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Photon",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Proton",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "A proton has charge +1 and mass close to one atomic mass unit."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_064",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A covalent bond forms mainly through?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Sharing electron pairs",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Transfer of protons",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Sharing neutrons",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Transfer of nuclei",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Covalent bonding involves shared electron pairs."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_065",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The molecular shape of methane is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Bent",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Tetrahedral",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Trigonal planar",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Linear",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Four bonding pairs around carbon arrange tetrahedrally."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_066",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which molecule has a polar covalent bond?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "N₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "O₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "HCl",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Cl₂",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Unequal electronegativity in HCl gives a polar bond."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_067",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which is the strongest intermolecular attraction among these for water?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "London forces only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Ion-induced dipole only",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Metallic bonding",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Hydrogen bonding",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Water molecules form hydrogen bonds through O–H groups."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_068",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "For N₂ + 3H₂ ⇌ 2NH₃, increasing pressure favors which side?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "NH₃ side",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Reactant side",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Neither side",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Only the catalyst side",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "The product side has fewer gas moles, so pressure increase favors it."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_069",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "At equilibrium in a closed reversible reaction, forward and reverse rates are?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Reverse is greater",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Equal",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Both zero",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Forward is greater",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Dynamic equilibrium has equal forward and reverse reaction rates."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_070",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "For a weak acid HA, adding its salt NaA usually suppresses HA ionization by?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Catalysis",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Oxidation",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Common-ion effect",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Hydrogen bonding",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Added A− shifts HA ⇌ H+ + A− toward undissociated HA."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_071",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "At constant pressure, heat absorbed by a system equals its change in?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Entropy only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Volume only",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Gibbs energy always",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Enthalpy",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "At constant pressure with only PV work, qₚ=ΔH."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_072",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "An exothermic reaction has which sign of ΔH?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Negative",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Positive",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Zero always",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Undefined",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Heat released by the system corresponds to negative enthalpy change."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_073",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The SI unit of molar entropy is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Pa m−3",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "J mol−1 K−1",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "J mol−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "K mol−1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Entropy is energy per amount of substance per kelvin."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_074",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The functional group in ethanol is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Aldehyde",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Amide",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Hydroxyl",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Carboxyl",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Ethanol contains the alcohol −OH group."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_075",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which formula represents an alkene with two carbon atoms?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "C₂H₆",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "C₂H₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "CH₄",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "C₂H₄",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "An acyclic alkene follows CnH2n, giving C₂H₄."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_076",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Oxidation of a primary alcohol under controlled conditions first gives?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "An aldehyde",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "A ketone",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "An ether only",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "An alkane",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "A primary alcohol oxidizes first to an aldehyde."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_077",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which reagent commonly tests for a carbon-carbon double bond?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Aqueous iodine only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Bromine water",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Sodium chloride solution",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Limewater",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Alkenes decolourize bromine by addition across the double bond."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_078",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "What is the mass percent of oxygen in water (H=1, O=16)?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "50.0%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "16.0%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "88.9%",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "11.1%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Oxygen contributes 16 of 18 g mol−1, or 88.9%."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_079",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The energy of an electron in a hydrogen-like atom becomes less negative as n?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Decreases",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Remains fixed",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Becomes zero at n=1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Increases",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Energy levels approach zero from below as principal quantum number rises."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_080",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which species has a trigonal pyramidal molecular shape?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "NH₃",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "BF₃",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "CO₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "CH₄",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "NH₃ has three bonds and one lone pair around nitrogen."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_081",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A sample contains 0.20 mol NaCl in 500 mL solution. Its molarity is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1.0 M",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.40 M",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.10 M",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2.5 M",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Molarity = 0.20 mol / 0.500 L = 0.40 M."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_082",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A compound is 40.0% C, 6.7% H, and 53.3% O by mass. Its empirical formula is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "C₂H₄O₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "CH₄O",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "CH₂O",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "CHO",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "For 100 g: C≈3.33, H≈6.7, O≈3.33 mol; divide by 3.33 to get 1:2:1."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_083",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "How many moles are in 11 g of CO₂ (M=44 g mol−1)?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.50 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.25 mol",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "n=m/M=11/44=0.25 mol."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_084",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "How many orbitals are present in a d subshell?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "7",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "10",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "A subshell has 2l+1 orbitals; d has l=2, giving five."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_085",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "For n=3 and l=1, the electron is in which subshell?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2p",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3p",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "3s",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3d",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The principal shell is n=3 and l=1 denotes p."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_086",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "An orbital can contain at most how many electrons?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4 with parallel spins",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "8",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2 with opposite spins",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The Pauli exclusion principle allows two electrons per orbital with opposite spins."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_087",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Which transition in hydrogen emits the highest-energy photon?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "n=3 to n=2",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "n=2 to n=1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "n=5 to n=4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "n=4 to n=1",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The largest energy gap among these is the transition to n=1 from n=4."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_088",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "What is the approximate bond angle in a trigonal planar molecule?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "120°",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "90°",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "109.5°",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "180°",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Three electron domains in a plane separate by about 120°."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_089",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Which molecule has a net dipole moment despite polar bonds?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "CCl₄",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "H₂O",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "CO₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "BF₃",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Bent geometry prevents cancellation of the O–H bond dipoles in water."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_090",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Which species has the shortest carbon-carbon bond?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "C₂H₆",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "All equal",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "C₂H₂",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "C₂H₄",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "A carbon-carbon triple bond has greater bond order and is shorter."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_091",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "The formal charge on oxygen in OH− is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "+1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "−2",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "−1",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Oxygen has one extra electron in hydroxide relative to neutral valence accounting."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_092",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "For an exothermic forward reaction, raising temperature shifts equilibrium?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Toward reactants",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Toward products",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "No shift",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Only changes catalyst activity",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Heat acts like a product, so added heat favors the reverse direction."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_093",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "For A ⇌ B, Kc=[B]/[A]. If [B]=0.6 M and [A]=0.2 M at equilibrium, Kc is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1.2",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.33",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Kc=0.6/0.2=3."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_094",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Adding a catalyst to a system already at equilibrium changes?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Product concentration permanently",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Reactant concentration permanently",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Neither equilibrium composition nor K",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Only K",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "A catalyst speeds both directions equally and does not change K or composition."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_095",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "For a weak acid, dilution generally causes its percentage ionization to?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Decrease",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Stay exactly constant",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Become zero",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Increase",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Ostwald dilution behavior predicts a larger ionized fraction at lower concentration."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_096",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A gas expands against constant external pressure P by ΔV. Expansion work on the system is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "−PΔV",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "+PΔV",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Zero always",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "P/ΔV",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "With the chemistry sign convention, expansion work is negative."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_097",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "If ΔH=−20 kJ mol−1 and ΔS=−50 J mol−1 K−1, ΔG at 300 K is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "−20 kJ mol−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "−5 kJ mol−1",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "−35 kJ mol−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "+5 kJ mol−1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "ΔG=ΔH−TΔS=−20−300(−0.050)=−5 kJ mol−1."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_098",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "For an ideal gas undergoing isothermal expansion, the change in internal energy is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Negative",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Equal to pressure",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Zero",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Positive",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Ideal-gas internal energy depends only on temperature, unchanged in an isothermal process."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_099",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "What is the IUPAC name of CH₃CH₂OH?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Methanol",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Ethanal",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Ethanoic acid",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Ethanol",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The two-carbon alcohol is named ethanol."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_100",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Electrophilic addition of HBr to propene without peroxide mainly gives?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2-bromopropane",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1-bromopropane",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1,2-dibromopropane",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Propanol",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Markovnikov addition places bromine on the more substituted carbon."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_101",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Which functional group defines a carboxylic acid?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "−NH₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "−COOH",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "−CHO",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "−OH only",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Carboxylic acids contain the carboxyl group −COOH."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_102",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Which pair are structural isomers?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Methane and methanol",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Benzene and cyclohexane",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Ethanol and dimethyl ether",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Ethane and ethene",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Ethanol and dimethyl ether share C₂H₆O but differ in connectivity."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_103",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "At STP using 22.4 L mol−1, 5.6 L gas corresponds to?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.50 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1.0 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4.0 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.25 mol",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "5.6/22.4=0.25 mol."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_104",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A photon has frequency 6.0×10¹⁴ Hz. Its energy is approximately?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4.0×10−19 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1.0×10−19 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4.0×10−20 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2.5×10−48 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "E=hν=(6.63×10−34)(6.0×10¹⁴)≈4.0×10−19 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_105",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Which molecule is nonpolar because its bond dipoles cancel by symmetry?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "SO₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "CCl₄",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "NH₃",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "H₂O",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Tetrahedral CCl₄ has four identical symmetrically arranged bond dipoles."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_106",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For 2H₂+O₂→2H₂O, 4 mol H₂ react with 1 mol O₂. What is produced and what remains?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1 mol H₂O; 2 mol O₂ remain",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4 mol H₂O; no O₂ remains",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2 mol H₂O; 2 mol H₂ remain",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "2 mol H₂O; no H₂ remains",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "One mole O₂ consumes 2 mol H₂ and forms 2 mol H₂O, leaving 2 mol H₂ from the initial 4 mol."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_107",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 5.0 g CaCO₃ sample gives 1.76 g CO₂, but gas collection is 80% efficient. What is the sample purity?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "80%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "90%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "64%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "100%",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Collected CO₂ is 1.76 g; actual yield is 1.76/0.80=2.20 g=0.05 mol. That requires 0.05 mol CaCO₃=5.0 g, so the sample is pure."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_108",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A solution has 0.50 mol solute in 2.0 kg solvent. Molality is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.25 mol kg−1",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1.0 mol kg−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.50 mol kg−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4.0 mol kg−1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Molality is moles per kg solvent: 0.50/2.0=0.25."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_109",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 0.20 mol sample of Na₂CO₃ contains how many moles of Na⁺ ions?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.60 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.40 mol",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.20 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.10 mol",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Each Na₂CO₃ formula unit provides two Na⁺, so 0.40 mol ions."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_110",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Some Basic Concepts of Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For 2H₂+O₂→2H₂O, mixing 6 mol H₂ with 2 mol O₂ leaves how much H₂?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1 mol",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2 mol",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0 mol",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Two moles O₂ consume four moles H₂, leaving two."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_111",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A hydrogen atom emits light when an electron falls from n=3 to n=2. The photon energy is proportional to?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1/3²−1/2²",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1/2−1/3",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3²−2²",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1/2²−1/3²",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Hydrogen level energies scale as −1/n², so emitted energy is proportional to 1/2²−1/3²."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_112",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "How many orbitals in the n=3 shell have l=1?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "9",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "For l=1 there are 2l+1=3 magnetic orbitals."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_113",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An electron is described by n=3, l=2. Which set of ml values is allowed?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0 only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "−2, −1, 0, +1, +2",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "−3 to +3",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "−1, 0, +1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "For l=2, ml ranges in integer steps from −l to +l."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_114",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Which orbital has a radial node?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2p",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1p",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2s",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "1s",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Radial nodes = n−l−1; for 2s this is 1, while 1s and 2p have zero."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_115",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Atomic Structure",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An electron has n=4 and l=3. Which subshell is indicated?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4d",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3f",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4p",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4f",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The principal level is 4 and l=3 denotes an f subshell."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_116",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Using VSEPR, what is the shape of SF₄?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Seesaw",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Tetrahedral",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Square planar",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Linear",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Five electron domains with one equatorial lone pair give a seesaw molecular shape."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_117",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Which species has the greatest bond order in the O₂ series?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "O₂²−",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "O₂⁺",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "O₂",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "O₂−",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Removing an antibonding electron from O₂ increases bond order from 2 to 2.5."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_118",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Which molecule has zero net dipole despite polar bonds?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "H₂O",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "H₂S",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "BF₃",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "NH₃",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Trigonal planar BF₃ is symmetric, so its bond dipoles cancel."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_119",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "How many sigma and pi bonds occur in ethyne, HC≡CH?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2 sigma and 3 pi",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5 sigma and 0 pi",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1 sigma and 2 pi",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3 sigma and 2 pi",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The triple bond contains one sigma plus two pi; two C–H bonds add two sigma."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_120",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Chemical Bonding",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Which has the highest lattice enthalpy magnitude, given similar structures?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "MgO",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "NaCl",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "KBr",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "CsI",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "MgO ions have higher charges and smaller radii, strengthening electrostatic attraction."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_121",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For N₂+3H₂⇌2NH₃, a pressure increase favors ammonia because?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "The catalyst is consumed",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Product side has fewer gas moles",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Product side has more gas moles",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Pressure changes K",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "The gas mole count falls from four to two, so compression favors products."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_122",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For A⇌B, Kc=4. Initially [A]=1 M and [B]=0. At equilibrium, [B]=x; x is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.20 M",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1.0 M",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "0.80 M",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.50 M",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "x/(1−x)=4, so x=0.80 M."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_123",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Adding NaA to weak acid HA shifts HA⇌H⁺+A⁻ in which direction?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Right",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "No shift",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Reaction stops",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Left",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Added common ion A⁻ drives equilibrium toward HA."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_124",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For an exothermic reaction at equilibrium, increasing temperature changes product yield by?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Decreasing it",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Increasing it",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "No change",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Making K infinite",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Heat is a product in the forward reaction, so added heat shifts equilibrium left."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_125",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Equilibrium",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For 2SO₂(g)+O₂(g)⇌2SO₃(g), what is Kp in terms of Kc?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Kc",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Kc(RT)−1",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Kc(RT)",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Kc(RT)²",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Δn gas=2−3=−1, so Kp=Kc(RT)^Δn=Kc/(RT)."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_126",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For ΔH=−40 kJ mol−1 and ΔS=−100 J mol−1 K−1, ΔG at 300 K is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "−40 kJ mol−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "+10 kJ mol−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "−10 kJ mol−1",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "−70 kJ mol−1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "ΔG=−40−300(−0.100)=−10 kJ mol−1."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_127",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An ideal gas expands isothermally. Which statement about ΔU and q+w is correct?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "ΔU>0 and q=w",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "ΔU<0 and q=0",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "ΔU=−w always",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "ΔU=0 and q=−w",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Ideal-gas internal energy depends only on temperature; at constant T, ΔU=0 so q+w=0."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_128",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A reaction has ΔH<0 and ΔS>0. Its spontaneity is expected?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "At all temperatures",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "Only at low temperature",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Only at high temperature",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "At no temperature",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "ΔG=ΔH−TΔS remains negative for positive T when both terms favor spontaneity."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_129",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For a reversible isothermal expansion of an ideal gas, the system entropy change is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "PΔV/T only",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "nR ln(V₂/V₁)",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "nR ln(V₁/V₂)",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Zero",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "For an ideal gas isothermally, ΔS=nR ln(V₂/V₁)."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_130",
+      "exam_code": "NEET",
+      "subject_name": "Chemistry",
+      "topic_name": "Organic Chemistry",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Propene reacts with HBr in the presence of peroxide. Major product?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1,2-dibromopropane",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Propanol",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1-bromopropane",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "2-bromopropane",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Peroxide initiates anti-Markovnikov radical addition, placing Br at the terminal carbon."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_131",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The SI unit of force is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "joule",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "pascal",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "watt",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "newton",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Force is measured in newtons, equivalent to kg m s−2."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_132",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "How many significant figures are in 0.00450?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "5",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Leading zeros are not significant; the final trailing zero after the decimal is significant."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_133",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Which is a vector quantity?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Mass",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Displacement",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Distance",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Speed",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Displacement has magnitude and direction."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_134",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The dimensional formula of velocity is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "[MLT−1]",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "[L²T−1]",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "[LT−1]",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "[LT−2]",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Velocity is length divided by time."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_135",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A micrometre equals?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10−3 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "10−9 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "10−2 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "10−6 m",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The SI prefix micro denotes 10−6."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_136",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A car travels 100 m in 5 s at constant speed. Speed?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "20 m s−1",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "5 m s−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "50 m s−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "500 m s−1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Speed is distance divided by time: 100/5=20 m s−1."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_137",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A body starts from rest and accelerates at 2 m s−2 for 3 s. Final speed?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "9 m s−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6 m s−1",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "2 m s−1",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3 m s−1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "v=u+at=0+2×3=6 m s−1."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_138",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The slope of a position-time graph represents?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Force",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Momentum",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Velocity",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Acceleration",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The time derivative of position is velocity."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_139",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A ball is thrown vertically upward. At its highest point its velocity is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Maximum upward",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Maximum downward",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Equal to g",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Zero",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "The instantaneous vertical velocity is zero at the turning point."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_140",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "For uniform acceleration, the velocity-time graph is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "A straight line",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "A circle",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "A horizontal parabola",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Always vertical",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Constant acceleration gives a linear change of velocity with time."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_141",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Newton’s first law describes?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Hooke’s law",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Inertia",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Gravitation",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Conservation of charge",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "An object maintains its state of rest or uniform motion absent net force."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_142",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A 2 kg body has acceleration 3 m s−2. Net force?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "9 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6 N",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "1.5 N",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Newton’s second law gives F=ma=2×3=6 N."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_143",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Action and reaction forces act on?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "The same body",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Only stationary bodies",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Only during collisions",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Different bodies",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Newton’s third-law force pair acts on two interacting bodies."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_144",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The SI unit of momentum is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "kg m s−1",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "kg m s−2",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "N m",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "J s−1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Momentum equals mass times velocity."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_145",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Friction between dry surfaces generally acts?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "In the direction of acceleration",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Opposite relative motion or its tendency",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Along the normal only",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Always upward",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Friction resists relative sliding or impending sliding."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_146",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Work done by a 10 N force over 2 m in its direction is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "20 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "5 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "W=Fs=10×2=20 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_147",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "The SI unit of power is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Joule",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Newton",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Pascal",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Watt",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Power is energy transferred per unit time and is measured in watts."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_148",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Kinetic energy of a mass m moving at speed v is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "½mv²",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "mv",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "mgh",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "½mv",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Kinetic energy is one half mass times speed squared."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_149",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Gravitational potential energy near Earth’s surface is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "mv",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "mgh",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "½mv²",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "F/t",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "A mass at height h has gravitational potential energy mgh relative to the reference level."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_150",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "If speed doubles, kinetic energy changes by what factor?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Half",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Eight",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Four",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Two",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Kinetic energy is proportional to speed squared."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_151",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A 4 Ω resistor is connected across a 12 V ideal source. What current flows?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "48 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3 A",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Ohm’s law gives I=V/R=12/4=3 A."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_152",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Two resistors of 2 Ω and 4 Ω are connected in series. Their equivalent resistance is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "6 Ω",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "2 Ω",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3 Ω",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8 Ω",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Series resistances add: 2+4=6 Ω."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_153",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "A 6 Ω resistor and a 3 Ω resistor are connected in parallel. Equivalent resistance?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "9 Ω",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2 Ω",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "1 Ω",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3 Ω",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "1/R=1/6+1/3=1/2, so R=2 Ω."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_154",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "For an ideal gas, absolute temperature is proportional to average molecular?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Mass density",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Charge",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Kinetic energy",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Potential energy only",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Kinetic theory relates mean translational kinetic energy to absolute temperature."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_155",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Easy",
+      "question_text": "Heat naturally flows from a body at 80°C to one at 20°C because?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "The colder body has greater energy",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Mass must flow",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Pressure is always higher",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Energy transfers from higher to lower temperature",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Spontaneous thermal transfer proceeds from higher to lower temperature."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_156",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A measured length is 2.0 m with uncertainty 0.1 m. Relative uncertainty is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5%",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "0.5%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "10%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "20%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Relative uncertainty=(0.1/2.0)×100%=5%."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_157",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "If x=at² and x is length, dimensions of a are?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "[T−2]",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "[LT−2]",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "[LT−1]",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "[L²T−2]",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "a=x/t², so its dimensions are length per time squared."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_158",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "Two perpendicular vectors have magnitudes 3 and 4. Resultant magnitude?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "5",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "7",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The resultant magnitude is √(3²+4²)=5."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_159",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "If a quantity is measured as (12.0±0.2) cm, its percentage error is about?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.2%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6.0%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "12%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1.7%",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Percentage error=(0.2/12.0)×100%≈1.7%."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_160",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "For z=x/y, x has 2% error and y 3% error. Maximum percentage error in z?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5%",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.5%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "For division, maximum relative errors add: 2%+3%=5%."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_161",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A body accelerates from 4 to 16 m/s in 6 s. Acceleration?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "20 m s−2",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "2 m s−2",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "3 m s−2",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "12 m s−2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "a=(16−4)/6=2 m s−2."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_162",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A body starts from rest, accelerates at 2 m/s² for 5 s. Distance covered?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "20 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "50 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "25 m",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "10 m",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "s=ut+½at²=0+0.5×2×25=25 m."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_163",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A projectile is launched at 20 m/s at 30°; take g=10 m/s². Time of flight?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1 s",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3.46 s",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4 s",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2 s",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "T=2u sinθ/g=2×20×0.5/10=2 s."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_164",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A velocity-time graph rises uniformly from 0 to 8 m/s over 4 s. Displacement?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "16 m",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "32 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4 m",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Displacement is triangular area: ½×4×8=16 m."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_165",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A runner completes one lap and returns to start. Average velocity over the lap is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Equal to average speed",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Zero",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "Lap length divided by time",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Positive maximum",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Net displacement is zero, so average velocity is zero."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_166",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 5 kg block on a frictionless surface is pulled by 10 N. Acceleration?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5 m/s²",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "50 m/s²",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2 m/s²",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.5 m/s²",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Newton’s second law gives a=F/m=10/5=2 m/s²."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_167",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 2 kg body moving at 3 m/s stops in 2 s. Average braking force magnitude?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1.5 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "12 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "3 N",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Acceleration magnitude=3/2=1.5 m/s²; force=2×1.5=3 N."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_168",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 60 kg person stands in a lift accelerating upward at 2 m/s²; g=10. Apparent weight?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "720 N",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "600 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "480 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "120 N",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Normal force m(g+a)=60×12=720 N."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_169",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 4 kg object experiences a net force of 12 N. Momentum change per second is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Zero",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "12 kg m/s each second",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "3 kg m/s each second",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "48 kg m/s each second",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Net force is the rate of change of momentum."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_170",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A block slides right while friction acts left. The friction work over rightward displacement is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Zero always",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Infinite",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Negative",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "Positive",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Friction is opposite displacement, so its work is negative."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_171",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 2 kg object at 3 m/s has kinetic energy?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "6 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "18 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "9 J",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "K=½mv²=0.5×2×9=9 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_172",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 10 kg mass is raised 2 m; take g=10 m/s². Gain in potential energy?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "200 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "20 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "100 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "500 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "ΔU=mgh=10×10×2=200 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_173",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 100 W device operates for 10 s. Energy used?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10,000 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1000 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "10 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "100 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Energy=P×t=100×10=1000 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_174",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 20 N force acts at 60° over 3 m. Work done?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "52 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "0 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "30 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "60 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "W=Fs cosθ=20×3×0.5=30 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_175",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 1 kg body falls 5 m from rest with no losses; g=10. Speed just before impact?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "5 m/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "50 m/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "√5 m/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "10 m/s",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "mgh=½mv² gives v=√(2×10×5)=10 m/s."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_176",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 4 Ω resistor carries 2 A for 5 s. How much electrical energy becomes heat?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "80 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "40 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "20 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "160 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Joule heating gives H=I²Rt=2²×4×5=80 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_177",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A wire has resistance R. If its length doubles and its cross-sectional area halves, same material, new resistance?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "R/4",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4R",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "2R",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "R/2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "R=ρL/A; doubling L and halving A multiplies resistance by 2×2=4."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_178",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A 3 Ω and 6 Ω pair is connected in parallel across 12 V. Total source current?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "4 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "9 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "6 A",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "2 A",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Equivalent resistance is 2 Ω, so source current is 12/2=6 A."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_179",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "An ideal gas is heated at constant volume. Work done by the gas is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Positive",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Negative",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "Equal to heat",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "Zero",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "At constant volume ΔV=0, so pressure-volume work is zero."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_180",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Medium",
+      "question_text": "A system absorbs 500 J heat and does 200 J work. Change in internal energy?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "300 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "700 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "−300 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "−700 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "First law ΔU=Q−W=500−200=300 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_181",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A box has sides 2.00±0.01 cm, 3.0±0.1 cm, and 4.0±0.2 cm. Approximate maximum percentage uncertainty in volume?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.5%",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "8.8%",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "3.3%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "5.0%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "For a product, relative uncertainties add: 0.5%+3.3%+5.0%=8.8%."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_182",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "For a simple pendulum T∝√(L/g). If its length is quadrupled while g is reduced to one quarter, the new period is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Half",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "Unchanged",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4 times the original",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "2 times",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "The factor is √[(4L)/(g/4)] = √16 = 4."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_183",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A vector A=(3,4) and B=(−4,3). Their dot product is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "−12",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "25",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "A·B=3(−4)+4(3)=0, so the vectors are perpendicular."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_184",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Units and Measurements",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A measured x has 2% uncertainty; y has 3%. For z=x²/y, maximum percentage uncertainty is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "7%",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1%",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "5%",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "8%",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Relative errors add with powers: 2(2%)+3%=7%."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_185",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A projectile is fired at 20 m/s at 30°; g=10. Its maximum height is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "20 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5 m",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "10 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "15 m",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Vertical speed is 10 m/s; H=u_y²/(2g)=100/20=5 m."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_186",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A car moving at 20 m/s brakes uniformly at 5 m/s². Stopping distance?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "80 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "10 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "40 m",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "20 m",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Using v²=u²+2as: 0=400−10s, so s=40 m."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_187",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A projectile is launched at 20 m/s at 30°; g=10. Horizontal range?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "20 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "10√3 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "40 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "20√3 m",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "R=u²sin60°/g=400(√3/2)/10=20√3 m."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_188",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A particle’s velocity is v=4t. Its displacement from t=0 to 3 s is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "18 m",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "12 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "36 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6 m",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Displacement is ∫₀³4t dt=2t²|₀³=18 m."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_189",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Kinematics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A boat heads east at 4 m/s across a river flowing north at 3 m/s. Ground speed?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12 m/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "5 m/s",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "7 m/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "1 m/s",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Perpendicular velocity components give √(4²+3²)=5 m/s."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_190",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 2 kg block rests on a rough horizontal surface, μs=0.4. Minimum force to start sliding (g=10)?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "20 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "4 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "8 N",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "5 N",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Maximum static friction μsN=0.4×2×10=8 N."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_191",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 1000 kg car rounds a flat curve of radius 50 m at 10 m/s. Required centripetal force?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "500 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "10,000 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "5000 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2000 N",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Fc=mv²/r=1000×100/50=2000 N."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_192",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 2 kg mass hangs at rest from a string in a lift accelerating downward at 2 m/s²; g=10. Tension?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "16 N",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "20 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "24 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "4 N",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "For downward lift acceleration, T=m(g−a)=2×8=16 N."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_193",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 0.2 kg ball changes velocity from +10 to −5 m/s in 0.1 s. Average force?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "+3 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "−30 N",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "+30 N",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "−3 N",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Δp=m(−15)=−3 kg m/s; dividing by 0.1 s gives −30 N."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_194",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Laws of Motion",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "Two masses 2 kg and 3 kg are connected over a frictionless pulley. g=10. Acceleration magnitude?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "10 m/s²",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1 m/s²",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "2 m/s²",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "5 m/s²",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Atwood acceleration=(3−2)g/(3+2)=10/5=2 m/s²."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_195",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 2 kg body starts at rest; a constant 6 N net force acts over 3 m. Final speed?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "3 m/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "6 m/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "9 m/s",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "√18 m/s",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "Work 18 J equals final kinetic energy: ½(2)v²=18, so v=√18."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_196",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A spring k=200 N/m is compressed 0.10 m. Stored energy?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "1 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "2 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "10 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "0.1 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Us=½kx²=0.5×200×0.01=1 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_197",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 2 kg mass moves at 5 m/s up a frictionless track. Maximum rise (g=10)?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "0.625 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "1.25 m",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "2.5 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "5 m",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "½mv²=mgh, so h=v²/(2g)=25/20=1.25 m."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_198",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Work, Energy and Power",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 500 W pump lifts 100 kg water each minute. Ideal lifting height (g=10)?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "300 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "50 m",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "30 m",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "3 m",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "Power gives work/min=30,000 J; mgh=100×10×h, hence h=30 m."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_199",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 12 V cell with internal resistance 1 Ω is connected to a 5 Ω load. Current and terminal voltage are?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2 A and 12 V",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3 A and 9 V",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "1 A and 5 V",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "2 A and 10 V",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "I=ε/(R+r)=12/6=2 A; terminal voltage across load is IR=10 V."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_200",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 4 Ω resistor is in series with a parallel pair of 6 Ω and 3 Ω, across 12 V. Circuit current?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "2 A",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "3 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6 A",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "Parallel pair is 2 Ω; total resistance is 4+2=6 Ω, so current is 12/6=2 A."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_201",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 2 Ω and 4 Ω resistor are in parallel across 12 V. Current through the 4 Ω branch?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "12 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "3 A",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "1.5 A",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "6 A",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "Parallel branches each have 12 V; current in the 4 Ω branch is 12/4=3 A."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_202",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Current Electricity",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "A 2 Ω resistor carries 3 A for 4 minutes. Heat produced?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "720 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "8640 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4320 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 4,
+          "option_text": "2160 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 3,
+      "explanation": "H=I²Rt=9×2×240=4320 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_203",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An ideal gas expands isobarically at 2×10⁵ Pa from 1 L to 3 L. Work by gas?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "200 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "600 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "4 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "400 J",
+          "is_correct": true
+        }
+      ],
+      "correct_answer_order": 4,
+      "explanation": "W=PΔV=2×10⁵×0.002=400 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_204",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "An ideal gas absorbs 800 J heat and does 300 J work. ΔU is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "500 J",
+          "is_correct": true
+        },
+        {
+          "option_order": 2,
+          "option_text": "1100 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 3,
+          "option_text": "−500 J",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "−1100 J",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 1,
+      "explanation": "First law gives ΔU=Q−W=800−300=500 J."
+    },
+    {
+      "source_question_id": "QGENAI_NEET_205",
+      "exam_code": "NEET",
+      "subject_name": "Physics",
+      "topic_name": "Thermodynamics",
+      "question_type": "MCQ",
+      "difficulty": "Hard",
+      "question_text": "One mole ideal gas expands isothermally from V to 2V. Entropy change is?",
+      "options": [
+        {
+          "option_order": 1,
+          "option_text": "Zero",
+          "is_correct": false
+        },
+        {
+          "option_order": 2,
+          "option_text": "R ln 2",
+          "is_correct": true
+        },
+        {
+          "option_order": 3,
+          "option_text": "2R",
+          "is_correct": false
+        },
+        {
+          "option_order": 4,
+          "option_text": "R/2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer_order": 2,
+      "explanation": "For reversible isothermal ideal-gas expansion, ΔS=nR ln(V₂/V₁)=R ln2."
+    }
+  ]
+}

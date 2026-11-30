@@ -1,6 +1,36 @@
 :root {
-  color: #102a43;
-  background: #f4f7fb;
+  color-scheme: dark;
+  --qgenai-canvas: #111319;
+  --qgenai-surface: #1a1d25;
+  --qgenai-surface-muted: #222631;
+  --qgenai-ink: #f1f3f7;
+  --qgenai-text: #c6cbd5;
+  --qgenai-muted: #969dac;
+  --qgenai-border: #303542;
+  --qgenai-accent: #c1f970;
+  --qgenai-accent-hover: #d0ff8e;
+  --qgenai-accent-soft: #29351e;
+  --qgenai-success: #62d6a3;
+  --qgenai-warning: #f0c36d;
+  --qgenai-danger: #ff8585;
+  --qgenai-focus: #c1f970;
+  --qgenai-radius-sm: 8px;
+  --qgenai-radius-md: 14px;
+  --qgenai-radius-lg: 20px;
+  --qgenai-shadow-sm: 0 5px 18px rgba(0, 0, 0, 0.18);
+  --qgenai-shadow-md: 0 18px 48px rgba(0, 0, 0, 0.26);
+  --qgenai-space-1: 4px;
+  --qgenai-space-2: 8px;
+  --qgenai-space-3: 12px;
+  --qgenai-space-4: 16px;
+  --qgenai-space-5: 20px;
+  --qgenai-space-6: 24px;
+  --qgenai-space-8: 32px;
+  --qgenai-space-10: 40px;
+  --qgenai-motion-fast: 140ms;
+  --qgenai-motion-normal: 200ms;
+  color: var(--qgenai-ink);
+  background: var(--qgenai-canvas);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -13,6 +43,9 @@
 body {
   margin: 0;
   min-width: 320px;
+  min-height: 100vh;
+  background: var(--qgenai-canvas);
+  color: var(--qgenai-ink);
 }
 
 button,
@@ -20,4 +53,20 @@ input,
 textarea,
 select {
   font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--qgenai-focus);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -1,0 +1,222 @@
+[
+  {
+    "source_question_id": "NEET_2024_103",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Biomolecules",
+    "provisional_difficulty": "Easy",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Direct identification of the enzyme inhibition concept.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_056",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Biomolecules",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating two separate statements.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_057",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Biomolecules",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating two statements involving protein terminology and haemoglobin structure.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2025_098",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Cell Structure",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating multiple statements about ribosome structure.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_054",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Cell Structure",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating multiple statements about the endomembrane system.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_091",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Cell Structure",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Assertion-Reason format requires evaluating both statements and their relationship.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2025_099",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Ecology",
+    "provisional_difficulty": "Easy",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Direct identification of an example of ex-situ conservation.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2024_109",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Ecology",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating several biodiversity-related statements.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2024_114",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Ecology",
+    "provisional_difficulty": "Easy",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Direct interpretation of K in the Verhulst-Pearl logistic growth equation.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2024_118",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Genetics",
+    "provisional_difficulty": "Easy",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Direct application of the test-cross concept.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2024_119",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Genetics",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires genotype inference using incomplete dominance.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_045",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Genetics",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating multiple statements about Klinefelter's Syndrome.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2025_101",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Human Physiology",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Matching format requires mapping four Human Physiology conditions to their descriptions.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2025_112",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Human Physiology",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating multiple factors involved in regulation of cardiac activity.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_062",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Human Physiology",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Assertion-Reason format requires evaluating the assertion and reason.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_095",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Human Physiology",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating multiple statements about skeletal muscle.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2024_127",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Plant Physiology",
+    "provisional_difficulty": "Easy",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Direct identification of the relevant auxin-related herbicidal concept.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_012",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Plant Physiology",
+    "provisional_difficulty": "Medium",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Requires evaluating two statements about transpiration.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_013",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Plant Physiology",
+    "provisional_difficulty": "Easy",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Direct identification of the micronutrient involved in water splitting during photosynthesis.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  },
+  {
+    "source_question_id": "NEET_2023_017",
+    "exam_code": "NEET",
+    "subject_name": "Biology",
+    "topic_name": "Plant Physiology",
+    "provisional_difficulty": "Easy",
+    "difficulty_source": "QGenAI_provisional_rule_based_review",
+    "reason": "Direct identification of the phytohormone involved in hastening maturity of juvenile conifers.",
+    "review_status": "PENDING_HUMAN_REVIEW",
+    "database_status": "NO_DATABASE_WRITE_PERFORMED"
+  }
+]

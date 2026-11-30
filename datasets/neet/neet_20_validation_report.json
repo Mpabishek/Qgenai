@@ -1,0 +1,30 @@
+{
+  "status": "PASS_STAGING_ONLY",
+  "database_import_allowed": false,
+  "dataset_total_records": 833,
+  "question_records_indexed": 573,
+  "selected_question_count": 20,
+  "prepared_record_count": 20,
+  "errors": [],
+  "topic_distribution": {
+    "Biomolecules": 3,
+    "Cell Structure": 3,
+    "Ecology": 3,
+    "Genetics": 3,
+    "Human Physiology": 4,
+    "Plant Physiology": 4
+  },
+  "separate_statement_questions": [
+    "NEET_2025_098",
+    "NEET_2023_054",
+    "NEET_2024_109",
+    "NEET_2023_045"
+  ],
+  "manual_topic_review_questions": [
+    "NEET_2025_101"
+  ],
+  "difficulty_status": "MISSING_IN_SOURCE",
+  "question_type_status": "MCQ_CANDIDATE_ONLY",
+  "database_status": "NO_DATABASE_WRITE_PERFORMED",
+  "next_gate": "Review topic/type/difficulty, then resolve Supabase IDs before any import."
+}

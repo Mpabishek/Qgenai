@@ -1,14 +1,28 @@
-import { useEffect, useState } from 'react'
-import SignUp from './pages/SignUp'
-import Login from './pages/Login'
-import Dashboard from './pages/Dashboard'
-import Practice from './pages/Practice'
+import { lazy, Suspense, useEffect, useState } from 'react'
+import './App.css'
 import { supabase } from './lib/supabaseClient'
+import { resolveAuthenticatedPage } from './lib/authNavigation'
+
+const SignUp = lazy(() => import('./pages/Signup.jsx'))
+const Login = lazy(() => import('./pages/Login.jsx'))
+const Dashboard = lazy(() => import('./pages/Dashboard.jsx'))
+const Practice = lazy(() => import('./pages/Practice.jsx'))
+const PasswordReset = lazy(() => import('./pages/PasswordReset.jsx'))
+
+function PageLoading({ message = 'Loading QGenAI...' }) {
+  return (
+    <div className="dashboard-loading" role="status" aria-live="polite">
+      <div className="loading-spinner" aria-hidden="true" />
+      <p>{message}</p>
+    </div>
+  )
+}
 
 function App() {
   const [page, setPage] = useState('signup')
   const [user, setUser] = useState(null)
   const [loading, setLoading] = useState(true)
+  const [practicePreset, setPracticePreset] = useState(null)
 
   useEffect(() => {
     const getSession = async () => {
@@ -18,7 +32,9 @@ function App() {
 
       if (session?.user) {
         setUser(session.user)
-        setPage('dashboard')
+        setPage(resolveAuthenticatedPage('INITIAL_SESSION', window.location.pathname))
+      } else if (window.location.pathname === '/reset-password') {
+        setPage('login')
       }
 
       setLoading(false)
@@ -28,10 +44,10 @@ function App() {
 
     const {
       data: { subscription },
-    } = supabase.auth.onAuthStateChange((_event, session) => {
+    } = supabase.auth.onAuthStateChange((event, session) => {
       if (session?.user) {
         setUser(session.user)
-        setPage('dashboard')
+        setPage(resolveAuthenticatedPage(event, window.location.pathname))
       } else {
         setUser(null)
         setPage('login')
@@ -66,38 +82,45 @@ function App() {
     setPage('login')
   }
 
+  const handlePasswordResetComplete = () => {
+    window.history.replaceState({}, '', '/')
+    setPage('dashboard')
+  }
+
+  const startPractice = (preset = null) => {
+    setPracticePreset(preset)
+    setPage('practice')
+  }
+
   if (loading) {
-    return (
-      <div className="dashboard-loading">
-        <div className="loading-spinner"></div>
-        <p>Loading QGenAI...</p>
-      </div>
-    )
+    return <PageLoading />
   }
 
- if (page === 'dashboard' && user) {
   return (
-    <Dashboard
-      user={user}
-      onLogout={handleLogout}
-      onStartPractice={() => setPage('practice')}
-    />
+    <Suspense fallback={<PageLoading message="Loading your page..." />}>
+      {page === 'dashboard' && user ? (
+        <Dashboard
+          user={user}
+          onLogout={handleLogout}
+          onStartPractice={startPractice}
+        />
+      ) : page === 'reset-password' && user ? (
+        <PasswordReset onComplete={handlePasswordResetComplete} />
+      ) : page === 'practice' && user ? (
+        <Practice
+          initialPreset={practicePreset}
+          onBack={() => {
+            setPracticePreset(null)
+            setPage('dashboard')
+          }}
+        />
+      ) : page === 'login' ? (
+        <Login onLogin={handleLogin} />
+      ) : (
+        <SignUp />
+      )}
+    </Suspense>
   )
-}
-
-if (page === 'practice' && user) {
-  return (
-    <Practice
-      onBack={() => setPage('dashboard')}
-    />
-  )
-}
-
-  if (page === 'login') {
-    return <Login onLogin={handleLogin} />
-  }
-
-  return <SignUp />
 }
 
 export default App
