@@ -1,0 +1,11 @@
+test_disabled_or_incomplete_provider_reports_setup_settings (test_tutor_providers.TutorProviderTests.test_disabled_or_incomplete_provider_reports_setup_settings) ... ok
+test_gemini_uses_generate_content_and_parses_structured_lesson (test_tutor_providers.TutorProviderTests.test_gemini_uses_generate_content_and_parses_structured_lesson) ... ok
+test_http_failure_and_timeout_raise_provider_error (test_tutor_providers.TutorProviderTests.test_http_failure_and_timeout_raise_provider_error) ... ok
+test_malformed_provider_lesson_is_rejected_without_fallback (test_tutor_providers.TutorProviderTests.test_malformed_provider_lesson_is_rejected_without_fallback) ... ok
+test_openai_uses_responses_endpoint_and_parses_structured_lesson (test_tutor_providers.TutorProviderTests.test_openai_uses_responses_endpoint_and_parses_structured_lesson) ... ok
+test_trusted_supabase_client_is_lazy_and_requires_server_secret (test_tutor_providers.TutorProviderTests.test_trusted_supabase_client_is_lazy_and_requires_server_secret) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.052s
+
+OK

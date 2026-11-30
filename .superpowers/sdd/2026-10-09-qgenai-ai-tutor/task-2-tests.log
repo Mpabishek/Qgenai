@@ -1,0 +1,19 @@
+test_disabled_provider_keeps_overview_data_and_returns_setup_for_lesson (test_tutor_api.TutorApiTests.test_disabled_provider_keeps_overview_data_and_returns_setup_for_lesson) ... ok
+test_missing_authentication_returns_401 (test_tutor_api.TutorApiTests.test_missing_authentication_returns_401) ... ok
+test_topic_without_owned_completed_mistakes_queries_no_question_content (test_tutor_api.TutorApiTests.test_topic_without_owned_completed_mistakes_queries_no_question_content) ... ok
+test_only_latest_five_user_owned_mistakes_are_loaded_for_lesson (test_tutor_data.TopicContextTests.test_only_latest_five_user_owned_mistakes_are_loaded_for_lesson) ... ok
+test_accuracy_excludes_skips_and_miss_rate_includes_them (test_tutor_data.TutorOverviewTests.test_accuracy_excludes_skips_and_miss_rate_includes_them) ... ok
+test_empty_history_has_zero_counts_without_invented_accuracy (test_tutor_data.TutorOverviewTests.test_empty_history_has_zero_counts_without_invented_accuracy) ... ok
+test_in_progress_unsupported_exam_and_non_mcq_sessions_are_excluded (test_tutor_data.TutorOverviewTests.test_in_progress_unsupported_exam_and_non_mcq_sessions_are_excluded) ... ok
+test_same_named_topics_in_different_exams_and_subjects_stay_separate (test_tutor_data.TutorOverviewTests.test_same_named_topics_in_different_exams_and_subjects_stay_separate) ... ok
+test_disabled_or_incomplete_provider_reports_setup_settings (test_tutor_providers.TutorProviderTests.test_disabled_or_incomplete_provider_reports_setup_settings) ... ok
+test_gemini_uses_generate_content_and_parses_structured_lesson (test_tutor_providers.TutorProviderTests.test_gemini_uses_generate_content_and_parses_structured_lesson) ... ok
+test_http_failure_and_timeout_raise_provider_error (test_tutor_providers.TutorProviderTests.test_http_failure_and_timeout_raise_provider_error) ... ok
+test_malformed_provider_lesson_is_rejected_without_fallback (test_tutor_providers.TutorProviderTests.test_malformed_provider_lesson_is_rejected_without_fallback) ... ok
+test_openai_uses_responses_endpoint_and_parses_structured_lesson (test_tutor_providers.TutorProviderTests.test_openai_uses_responses_endpoint_and_parses_structured_lesson) ... ok
+test_trusted_supabase_client_is_lazy_and_requires_server_secret (test_tutor_providers.TutorProviderTests.test_trusted_supabase_client_is_lazy_and_requires_server_secret) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.135s
+
+OK

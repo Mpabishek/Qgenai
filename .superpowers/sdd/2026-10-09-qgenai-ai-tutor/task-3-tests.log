@@ -1,0 +1,21 @@
+
+> frontend@0.0.0 test
+> node --test
+
+✔ password recovery returns the user to a password reset page (3.0166ms)
+✔ ordinary authenticated sessions open the dashboard (0.4706ms)
+✔ buildPracticeAnalytics summarizes supported sessions and their attempts (26.7263ms)
+✔ buildPracticeAnalytics reports empty activity without invented accuracy (2.2961ms)
+✔ tutor view state distinguishes loading and error (1.4944ms)
+✔ tutor setup state is explicit when no provider is configured (0.2607ms)
+✔ tutor empty and ready states reflect saved practice history (0.1992ms)
+✔ a backend topic creates a five-question MCQ practice preset (2.0418ms)
+✔ a practice preset resolves only against matching loaded master data (0.3565ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 308.4453
